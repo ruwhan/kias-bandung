@@ -2,7 +2,7 @@
 layout: default
 ---
 
-{% assign classes = site.classes | sort: "day_order" %}
+{% assign classes = site.classes | where_exp: "class", "class.demo != true" | sort: "day_order" %}
 {% assign translation = site.data.i18n[site.lang] | default: site.data.i18n[site.default_lang] %}
 {% assign day_names = translation.weekdays %}
 

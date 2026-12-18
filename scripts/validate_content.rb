@@ -275,7 +275,7 @@ module Validator
       result.error(file, "duplicate class ref: #{ref}") if refs.key?(ref)
       refs[ref] = data unless ref.empty?
 
-      %w[title teacher day start_time end_time timezone format recurrence].each do |field|
+      %w[title teacher day start_time timezone format recurrence].each do |field|
         result.error(file, "#{field} is required") if data[field].to_s.strip.empty?
       end
       result.error(file, "teacher ref does not exist: #{data["teacher"]}") unless speakers.key?(data["teacher"])
@@ -285,7 +285,7 @@ module Validator
         result.error(file, "day_order does not match day")
       end
       result.error(file, "start_time must use HH:MM") unless valid_time?(data["start_time"])
-      result.error(file, "end_time must use HH:MM") unless valid_time?(data["end_time"])
+      result.error(file, "end_time must use HH:MM") if data["end_time"] && !valid_time?(data["end_time"])
       if valid_time?(data["start_time"]) && valid_time?(data["end_time"]) && minutes(data["end_time"]) <= minutes(data["start_time"])
         result.error(file, "end_time must be after start_time")
       end

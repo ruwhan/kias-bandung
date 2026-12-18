@@ -127,6 +127,7 @@ id:
     callout_body: Seminar, konferensi, kajian tamu, dan pertemuan komunitas diterbitkan terpisah agar detailnya tetap akurat.
     open_calendar: Buka kalender acara
     no_class_prefix: Tidak ada kelas
+    until_finish: Selesai
   series_index:
     eyebrow: Rangkaian panjang
     title: Seri
@@ -373,6 +374,7 @@ en:
     callout_body: Seminars, conferences, guest lectures, and community gatherings are published separately so their details stay precise.
     open_calendar: Open the events calendar
     no_class_prefix: No class
+    until_finish: Until finish
   series_index:
     eyebrow: Longer threads
     title: Series

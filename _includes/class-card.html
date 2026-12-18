@@ -5,7 +5,7 @@
 <article class="class-card">
   <div class="class-card__time">
     <span class="class-card__start">{{ class.start_time }}</span>
-    <span class="class-card__end">{{ class.end_time }}</span>
+    <span class="class-card__end">{% if class.end_time %}{{ class.end_time }}{% else %}{{ 'schedule.until_finish' | t }}{% endif %}</span>
   </div>
   <div class="class-card__body">
     <p class="class-card__kicker">

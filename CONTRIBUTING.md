@@ -198,6 +198,7 @@ Optional notes in Markdown.
 ```
 
 - `recurrence` is human-readable text; the site does not generate future event files.
+- `end_time` is optional; omit it when a class runs until finished and the card will show the localized “until finish” label.
 - List temporary cancellations in `exceptions`. Remove them when they pass.
 - For online classes, use `format: online` and an `online_note`.
 
