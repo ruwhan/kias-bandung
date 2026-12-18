@@ -18,7 +18,7 @@ layout: default
 {% endif %}
 {% assign grid_events = active_events | slice: 0, 4 %}
 {% assign upcoming_classes = site.classes | sort: "day_order" %}
-{% assign past_events = site.events | where: "is_past", true | sort: "sort_key" | reverse %}
+{% assign past_events = site.events | where: "is_past", true | where_exp: "event", "event.demo != true" | sort: "sort_key" | reverse %}
 
 <section class="hero" data-parallax>
   <div class="hero__pattern" aria-hidden="true" data-parallax-layer data-parallax-depth="-0.11" data-parallax-max="32"></div>
@@ -179,7 +179,6 @@ layout: default
 </section>
 {% endif %}
 
-{% if past_events.size > 0 %}
 <section class="section section--tint" aria-labelledby="archive-heading">
   <div class="container">
     <div class="section-head">
@@ -190,6 +189,7 @@ layout: default
       <a class="link-arrow" href="{{ '/archive/' | relative_url }}">Open the archive {% include icon.html name="arrow-right" %}</a>
     </div>
 
+    {% if past_events.size > 0 %}
     <ol class="archive-list">
       {% for event in past_events limit: 3 %}
         <li class="archive-list__item">
@@ -207,9 +207,14 @@ layout: default
         </li>
       {% endfor %}
     </ol>
+    {% else %}
+      <div class="empty-state">
+        <p>There are no past gatherings in the archive yet. Events will appear here once they have taken place.</p>
+        <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Browse upcoming events</a>
+      </div>
+    {% endif %}
   </div>
 </section>
-{% endif %}
 
 <section class="section visit-section" aria-labelledby="visit-heading">
   <div class="container visit-section__grid">
