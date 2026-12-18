@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-label="Poster for The Merciful, session one of The Names of Allah">
+  <defs>
+    <radialGradient id="deep" cx="28%" cy="16%" r="85%">
+      <stop offset="0" stop-color="#1C3A2D"/>
+      <stop offset=".65" stop-color="#101F18"/>
+      <stop offset="1" stop-color="#0A130F"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#deep)"/>
+  <g fill="none" stroke="#C9A45C">
+    <path d="M-80 420c160-170 340-170 500 0s340 170 500 0" stroke-width=".9" opacity=".25"/>
+    <path d="M-80 500c160-170 340-170 500 0s340 170 500 0" stroke-width=".9" opacity=".3"/>
+    <path d="M-80 580c160-170 340-170 500 0s340 170 500 0" stroke-width=".9" opacity=".35"/>
+    <path d="M-80 660c160-170 340-170 500 0s340 170 500 0" stroke-width=".9" opacity=".4"/>
+    <path d="M-80 740c160-170 340-170 500 0s340 170 500 0" stroke-width=".9" opacity=".45"/>
+    <circle cx="400" cy="300" r="150" stroke-width="1" opacity=".3"/>
+    <circle cx="400" cy="300" r="100" stroke-width="1" opacity=".4"/>
+    <g stroke-width="1.4" opacity=".7">
+      <rect x="340" y="240" width="120" height="120" rx="6" transform="rotate(45 400 300)"/>
+    </g>
+  </g>
+  <circle cx="400" cy="300" r="22" fill="#C9A45C" opacity=".8"/>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#C9A45C">
+    <text x="64" y="92" font-size="15" letter-spacing="5">THE NAMES OF ALLAH · SESSION ONE</text>
+    <line x1="64" y1="118" x2="350" y2="118" stroke="#C9A45C" stroke-width="1.2" opacity=".55"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F5F0E6">
+    <text x="60" y="872" font-size="104" letter-spacing="-3">THE</text>
+    <text x="60" y="972" font-size="104" font-style="italic" letter-spacing="-3">MERCIFUL</text>
+    <text x="64" y="1032" font-size="27" font-style="italic" fill="#D9C69B">Ar-Rahman · the name that holds us</text>
+  </g>
+
+  <line x1="64" y1="1070" x2="736" y2="1070" stroke="#C9A45C" stroke-width=".7" opacity=".35"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#F5F0E6">
+    <text x="64" y="1112" font-size="14" letter-spacing="2" opacity=".6">12 SEPTEMBER 2026</text>
+    <text x="64" y="1138" font-size="14" letter-spacing="2" opacity=".6">19:30 · GMT+7</text>
+    <text x="440" y="1112" font-size="14" letter-spacing="2" opacity=".6">USTADH IBRAHIM SALIM</text>
+    <text x="440" y="1138" font-size="14" letter-spacing="2" opacity=".6">AL-AMANAH HALL</text>
+    <text x="64" y="1176" font-size="13" letter-spacing="3" fill="#C9A45C">SESSION ONE · ARCHIVED</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+{% assign archived = site.events | where: "is_archive", true | sort: "sort_key" | reverse %}
+{% assign recordings = archived | where_exp: "e", "e.recording_url" %}
+
+<header class="page-hero">
+  <div class="container page-hero__inner">
+    <p class="eyebrow">Where we have been</p>
+    <h1>Archive</h1>
+    <p class="page-hero__lede">Past gatherings, cancelled dates, and recordings where they are available.</p>
+  </div>
+</header>
+
+<div class="container page-body page-body--wide">
+  <h2 class="sr-only">Archived events</h2>
+  {% if archived.size > 0 %}
+    <div class="archive-summary">
+      <p>{{ archived.size }} event{% if archived.size != 1 %}s{% endif %} in the archive{% if recordings.size > 0 %} · {{ recordings.size }} recording{% if recordings.size != 1 %}s{% endif %}{% endif %}.</p>
+    </div>
+    <div class="event-grid">
+      {% for event in archived %}
+        {% include event-card.html event=event %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state">
+      <p>The archive is empty for now. Past events and recordings will appear here after they take place.</p>
+      <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Browse upcoming events</a>
+    </div>
+  {% endif %}
+</div>

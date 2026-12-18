@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-label="Poster for the Winter Conference, marked cancelled">
+  <defs>
+    <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2C2117"/>
+      <stop offset=".6" stop-color="#1E1711"/>
+      <stop offset="1" stop-color="#120E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#sand)"/>
+
+  <g transform="translate(400 330)" fill="none" stroke="#E4C07A">
+    <g stroke-width="1.2" opacity=".5">
+      <rect x="-150" y="-150" width="300" height="300" rx="6"/>
+      <rect x="-150" y="-150" width="300" height="300" rx="6" transform="rotate(45)"/>
+      <rect x="-100" y="-100" width="200" height="200" rx="4" transform="rotate(22.5)" opacity=".4"/>
+      <rect x="-100" y="-100" width="200" height="200" rx="4" transform="rotate(67.5)" opacity=".4"/>
+    </g>
+    <circle r="60" stroke-width=".9" opacity=".5"/>
+    <circle r="7" fill="#E4C07A" stroke="none"/>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#E4C07A">
+    <text x="64" y="92" font-size="15" letter-spacing="5">MAJLIS · CONFERENCE</text>
+    <line x1="64" y1="118" x2="238" y2="118" stroke="#E4C07A" stroke-width="1.2" opacity=".55"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F5F0E6">
+    <text x="60" y="706" font-size="80" letter-spacing="-2">WINTER</text>
+    <text x="60" y="790" font-size="80" letter-spacing="-2">CONFERENCE</text>
+    <text x="64" y="856" font-size="28" font-style="italic" fill="#E0CDA6">A day of learning, together</text>
+  </g>
+
+  <g transform="translate(548 620) rotate(-8)">
+    <rect x="-102" y="-33" width="204" height="66" rx="4" fill="#E4C07A"/>
+    <text x="0" y="8" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#1E1711">CANCELLED</text>
+  </g>
+
+  <line x1="64" y1="920" x2="736" y2="920" stroke="#E4C07A" stroke-width=".7" opacity=".4"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#F5F0E6">
+    <text x="64" y="978" font-size="16" letter-spacing="2" opacity=".55">DATE</text>
+    <text x="64" y="1014" font-size="27" font-family="Georgia, 'Times New Roman', serif">19 December 2026</text>
+    <text x="64" y="1046" font-size="17" fill="#D8CBB6">09:00 – 17:00 · GMT+7</text>
+
+    <text x="440" y="978" font-size="16" letter-spacing="2" opacity=".55">VENUE</text>
+    <text x="440" y="1014" font-size="21" font-family="Georgia, 'Times New Roman', serif">Al-Amanah Hall</text>
+    <text x="440" y="1046" font-size="16" fill="#D8CBB6">12 Garden Walk</text>
+    <text x="440" y="1068" font-size="16" fill="#D8CBB6">Jakarta</text>
+  </g>
+  <text x="64" y="1140" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#E4C07A">THIS EVENT WILL NOT TAKE PLACE</text>
+</svg>

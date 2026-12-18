@@ -1,0 +1,16 @@
+name: Majlis
+short_name: Majlis
+tagline: A community of learning
+description: >-
+  A local, independent community programme of lectures, study circles,
+  seminars, and gatherings. Everyone is welcome.
+email: salam@example.org
+location: Jakarta, Indonesia
+venue:
+  name: Al-Amanah Hall
+  address: 12 Garden Walk, Jakarta
+  maps_url:
+social:
+  instagram:
+  youtube:
+  telegram:

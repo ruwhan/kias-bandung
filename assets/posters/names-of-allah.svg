@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-label="Poster for The Names of Allah: Living the Ninety-Nine">
+  <defs>
+    <radialGradient id="bg" cx="78%" cy="14%" r="80%">
+      <stop offset="0" stop-color="#1C4B3D"/>
+      <stop offset=".55" stop-color="#0D241D"/>
+      <stop offset="1" stop-color="#081510"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#C9A45C" stroke-width=".6" opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bg)"/>
+  <rect width="800" height="1200" fill="url(#grid)"/>
+
+  <g transform="translate(560 250)" fill="none" stroke="#C9A45C">
+    <circle r="190" stroke-width=".8" opacity=".18"/>
+    <circle r="150" stroke-width=".9" opacity=".28"/>
+    <circle r="110" stroke-width="1" opacity=".4"/>
+    <g stroke-width="1.4">
+      <rect x="-78" y="-78" width="156" height="156" rx="7"/>
+      <rect x="-78" y="-78" width="156" height="156" rx="7" transform="rotate(45)"/>
+    </g>
+    <circle r="34" stroke-width="1.2" opacity=".7"/>
+    <circle r="9" fill="#C9A45C" stroke="none"/>
+  </g>
+  <g fill="#C9A45C" opacity=".55">
+    <circle cx="664" cy="404" r="2.4"/><circle cx="704" cy="446" r="2.4"/>
+    <circle cx="648" cy="500" r="2.4"/><circle cx="710" cy="544" r="2.4"/>
+    <circle cx="672" cy="590" r="2.4"/><circle cx="724" cy="636" r="2.4"/>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#C9A45C">
+    <text x="64" y="92" font-size="15" letter-spacing="5">MAJLIS · LECTURE SERIES</text>
+    <line x1="64" y1="118" x2="222" y2="118" stroke="#C9A45C" stroke-width="1.2" opacity=".65"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F5F0E6">
+    <text x="60" y="332" font-size="86" letter-spacing="-2">THE NAMES</text>
+    <text x="60" y="425" font-size="86" letter-spacing="-2">OF ALLAH</text>
+    <text x="64" y="502" font-size="31" font-style="italic" fill="#D8C49A">Living the Ninety-Nine</text>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#C8D5CE">
+    <text x="64" y="626" font-size="16" letter-spacing="3">A SERIES ON KNOWING AND LIVING</text>
+    <text x="64" y="655" font-size="16" letter-spacing="3">THE DIVINE NAMES</text>
+  </g>
+
+  <line x1="64" y1="742" x2="736" y2="742" stroke="#C9A45C" stroke-width=".8" opacity=".4"/>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#F5F0E6">
+    <text x="64" y="812" font-size="17" letter-spacing="2" opacity=".6">DATE</text>
+    <text x="64" y="852" font-size="32" font-family="Georgia, 'Times New Roman', serif">14 November 2026</text>
+    <text x="64" y="888" font-size="18" fill="#C8D5CE">19:30 – 21:00 · GMT+7</text>
+
+    <text x="440" y="812" font-size="17" letter-spacing="2" opacity=".6">SPEAKER</text>
+    <text x="440" y="852" font-size="26" font-family="Georgia, 'Times New Roman', serif">Ustadh Ibrahim Salim</text>
+
+    <text x="64" y="972" font-size="17" letter-spacing="2" opacity=".6">VENUE</text>
+    <text x="64" y="1012" font-size="24" font-family="Georgia, 'Times New Roman', serif">Al-Amanah Hall</text>
+    <text x="64" y="1044" font-size="17" fill="#C8D5CE">12 Garden Walk · Jakarta</text>
+  </g>
+
+  <line x1="64" y1="1104" x2="736" y2="1104" stroke="#C9A45C" stroke-width=".8" opacity=".35"/>
+  <text x="64" y="1148" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#C9A45C">FREE TO ATTEND · ALL ARE WELCOME</text>
+</svg>

@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+<header class="page-hero">
+  <div class="container page-hero__inner">
+    <p class="eyebrow">The people</p>
+    <h1>Speakers &amp; teachers</h1>
+    <p class="page-hero__lede">The teachers, hosts, and study companions who lead our lectures, circles, and intensives.</p>
+  </div>
+</header>
+
+<div class="container page-body page-body--wide">
+  <h2 class="sr-only">All speakers</h2>
+  {% if site.speakers.size > 0 %}
+    <div class="people-grid people-grid--wide">
+      {% for speaker in site.speakers %}
+        {% include speaker-card.html speaker=speaker %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><p>Speaker profiles are being prepared. Please check back soon.</p></div>
+  {% endif %}
+
+  <div class="callout">
+    <p class="eyebrow">A note on profiles</p>
+    <h2>Verified information only</h2>
+    <p>We publish a speaker profile only when the person has agreed to it and the details have been checked. We do not infer credentials, affiliations, or identities from a name.</p>
+  </div>
+</div>

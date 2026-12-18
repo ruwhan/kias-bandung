@@ -1,0 +1,49 @@
+---
+layout: default
+---
+
+{% assign classes = site.classes | sort: "day_order" %}
+{% assign day_names = "Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday" | split: "," %}
+
+<header class="page-hero">
+  <div class="container page-hero__inner">
+    <p class="eyebrow">The weekly rhythm</p>
+    <h1>Recurring schedule</h1>
+    <p class="page-hero__lede">Classes, circles, and study programmes that meet regularly. One-off events live in the <a href="{{ '/events/' | relative_url }}">events calendar</a>.</p>
+  </div>
+</header>
+
+<div class="container page-body page-body--wide">
+  <div class="schedule-note">
+    <h2>How to read this page</h2>
+    <p>Each programme meets at the time and in the timezone shown. Temporary cancellations are listed with the class. A recurring class is not the same as a one-off event: check the <a href="{{ '/events/' | relative_url }}">events calendar</a> for special dates.</p>
+  </div>
+
+  <div class="week-schedule">
+    {% for day_name in day_names %}
+      {% assign day_number = forloop.index %}
+      {% assign day_classes = classes | where: "day_order", day_number %}
+      {% if day_classes.size > 0 %}
+        <section class="day-row" aria-labelledby="day-{{ day_number }}">
+          <div class="day-row__label">
+            <h2 id="day-{{ day_number }}">{{ day_name }}</h2>
+          </div>
+          <div class="day-row__classes">
+            {% for class in day_classes %}
+              {% include class-card.html class=class %}
+            {% endfor %}
+          </div>
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  <div class="callout callout--split">
+    <div>
+      <p class="eyebrow">Also on</p>
+      <h2>One-off events</h2>
+      <p>Seminars, conferences, guest lectures, and community gatherings are published separately so their details stay precise.</p>
+    </div>
+    <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Open the events calendar {% include icon.html name="arrow-right" %}</a>
+  </div>
+</div>

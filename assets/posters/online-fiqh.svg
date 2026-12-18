@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-label="Poster for The Fiqh of Everyday Transactions, an online lecture">
+  <defs>
+    <radialGradient id="glow" cx="70%" cy="20%" r="75%">
+      <stop offset="0" stop-color="#14384A"/>
+      <stop offset=".6" stop-color="#0A1822"/>
+      <stop offset="1" stop-color="#071018"/>
+    </radialGradient>
+    <pattern id="fine" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#6FC3A9" stroke-width=".5" opacity=".1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1200" fill="url(#glow)"/>
+  <rect width="800" height="1200" fill="url(#fine)"/>
+
+  <g transform="translate(575 300)" fill="none" stroke="#6FC3A9">
+    <circle r="190" stroke-width=".8" opacity=".22"/>
+    <circle r="130" stroke-width=".8" opacity=".3"/>
+    <ellipse rx="190" ry="70" stroke-width=".8" opacity=".35"/>
+    <ellipse rx="70" ry="190" stroke-width=".8" opacity=".35"/>
+    <path d="M-190 0h380M0-190v380" stroke-width=".6" opacity=".25"/>
+    <g stroke="#C9A45C" stroke-width="1.3">
+      <rect x="-58" y="-58" width="116" height="116" rx="6" transform="rotate(45)"/>
+    </g>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#C9A45C">
+    <text x="64" y="92" font-size="15" letter-spacing="5">MAJLIS · ONLINE LECTURE</text>
+    <line x1="64" y1="118" x2="250" y2="118" stroke="#C9A45C" stroke-width="1.2" opacity=".6"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F5F0E6">
+    <text x="60" y="352" font-size="64" letter-spacing="-2">THE FIQH OF</text>
+    <text x="60" y="426" font-size="64" letter-spacing="-2">EVERYDAY</text>
+    <text x="60" y="500" font-size="64" letter-spacing="-2">TRANSACTIONS</text>
+    <text x="64" y="566" font-size="26" font-style="italic" fill="#A9D8C7">Faith in the small print</text>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#BFD2CC">
+    <text x="64" y="658" font-size="16" letter-spacing="3">CONTRACTS · DEBT · TRADE · TRUST</text>
+    <text x="64" y="688" font-size="16" letter-spacing="3">A PRACTICAL EVENING FOR EVERYDAY LIFE</text>
+  </g>
+
+  <line x1="64" y1="754" x2="736" y2="754" stroke="#6FC3A9" stroke-width=".7" opacity=".35"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#F5F0E6">
+    <text x="64" y="816" font-size="16" letter-spacing="2" opacity=".55">DATE</text>
+    <text x="64" y="852" font-size="30" font-family="Georgia, 'Times New Roman', serif">5 December 2026</text>
+    <text x="64" y="886" font-size="18" fill="#A9D8C7">20:00 – 21:30 · GMT+7</text>
+
+    <text x="64" y="962" font-size="16" letter-spacing="2" opacity=".55">SPEAKER</text>
+    <text x="64" y="998" font-size="24" font-family="Georgia, 'Times New Roman', serif">Ustadh Yusuf Ali</text>
+
+    <text x="64" y="1070" font-size="16" letter-spacing="2" opacity=".55">FORMAT</text>
+    <text x="64" y="1106" font-size="24" font-family="Georgia, 'Times New Roman', serif">Live online</text>
+    <text x="64" y="1138" font-size="16" fill="#A9D8C7">Link shared with registered attendees</text>
+  </g>
+
+  <g transform="translate(612 1044)">
+    <rect x="-64" y="-30" width="128" height="60" rx="30" fill="none" stroke="#6FC3A9" stroke-width="1.2" opacity=".65"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" letter-spacing="2" fill="#6FC3A9">ONLINE</text>
+  </g>
+</svg>

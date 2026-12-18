@@ -1,0 +1,18 @@
+{% assign event = include.event %}
+{% if event.poster %}
+<div class="poster{% if include.class %} {{ include.class }}{% endif %}">
+  <img
+    src="{{ event.poster | relative_url }}"
+    alt="{{ event.poster_alt | default: event.title | escape }}"
+    width="800"
+    height="1200"
+    loading="{{ include.loading | default: 'lazy' }}"
+    decoding="async">
+</div>
+{% else %}
+<div class="poster poster--fallback{% if include.class %} {{ include.class }}{% endif %}" role="img" aria-label="No poster available for {{ event.title | escape }}">
+  <span class="poster__fallback-star" aria-hidden="true">✦</span>
+  <span class="poster__fallback-title">{{ event.title }}</span>
+  <span class="poster__fallback-meta">{{ event.date | date: "%d %b %Y" }}</span>
+</div>
+{% endif %}

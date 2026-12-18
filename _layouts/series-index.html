@@ -1,0 +1,24 @@
+---
+layout: default
+---
+
+<header class="page-hero">
+  <div class="container page-hero__inner">
+    <p class="eyebrow">Longer threads</p>
+    <h1>Series</h1>
+    <p class="page-hero__lede">Multi-part programmes for going deeper: lecture series, study tracks, and seasonal intensives.</p>
+  </div>
+</header>
+
+<div class="container page-body page-body--wide">
+  <h2 class="sr-only">All series</h2>
+  {% if site.series.size > 0 %}
+    <div class="series-grid">
+      {% for series in site.series %}
+        {% include series-card.html series=series %}
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state"><p>There are no series published yet. New programmes will appear here.</p></div>
+  {% endif %}
+</div>

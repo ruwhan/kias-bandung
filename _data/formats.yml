@@ -1,0 +1,6 @@
+- id: in_person
+  label: In person
+- id: online
+  label: Online
+- id: hybrid
+  label: Hybrid

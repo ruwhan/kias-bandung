@@ -1,0 +1,87 @@
+# ---------------------------------------------------------------------------
+# Site identity
+# Replace the placeholder organization name, domain, and contact details
+# before publishing real content.
+# ---------------------------------------------------------------------------
+title: Majlis
+tagline: A community of learning
+description: >-
+  An independent community programme of lectures, study circles, seminars, and
+  gatherings. Explore what is coming up and find your place among us.
+author: Majlis
+lang: en
+timezone: Asia/Jakarta
+
+# Deployment target. For a GitHub Pages project site use:
+#   url: "https://USERNAME.github.io"
+#   baseurl: "/REPOSITORY"
+url: "https://majlis.example.org"
+baseurl: ""
+
+logo: /assets/images/logo-512.png
+default_og_image: /assets/images/og-default.png
+title_separator: "—"
+
+# Show the sample-content notice. Set to false once real content is published.
+demo_mode: true
+
+# ---------------------------------------------------------------------------
+# Collections
+# Filenames are the stable slugs: _events/names-of-allah.md -> /events/names-of-allah/
+# ---------------------------------------------------------------------------
+collections:
+  events:
+    output: true
+    permalink: /events/:name/
+  speakers:
+    output: true
+    permalink: /speakers/:name/
+  series:
+    output: true
+    permalink: /series/:name/
+  classes:
+    output: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-default.png
+  - scope:
+      path: ""
+      type: events
+    values:
+      layout: event
+  - scope:
+      path: ""
+      type: speakers
+    values:
+      layout: speaker
+  - scope:
+      path: ""
+      type: series
+    values:
+      layout: series
+
+# ---------------------------------------------------------------------------
+# Build
+# ---------------------------------------------------------------------------
+future: true
+permalink: pretty
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+sass:
+  style: compressed
+
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - SPEC.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - .github

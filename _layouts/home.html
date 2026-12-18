@@ -1,0 +1,232 @@
+---
+layout: default
+---
+
+{% assign org = site.data.organization %}
+{% assign active_events = site.events | where: "is_active", true | sort: "sort_key" %}
+{% assign featured = active_events | where: "featured", true | first %}
+{% assign featured = featured | default: active_events.first %}
+{% assign grid_events = active_events | slice: 0, 4 %}
+{% assign upcoming_classes = site.classes | sort: "day_order" %}
+{% assign past_events = site.events | where: "is_past", true | sort: "sort_key" | reverse %}
+
+<section class="hero" data-parallax>
+  <div class="hero__pattern" aria-hidden="true" data-parallax-layer data-parallax-depth="-0.11" data-parallax-max="32"></div>
+  <div class="hero__ornament" aria-hidden="true" data-parallax-layer data-parallax-depth="-0.12" data-parallax-max="36"></div>
+  <div class="container hero__inner">
+    {% if featured %}
+      <div class="hero__copy">
+        <p class="eyebrow">
+          <span class="eyebrow__dot" aria-hidden="true"></span>
+          Featured gathering
+          <span class="hero__date">{{ featured.date | date: "%-d %b" }}</span>
+        </p>
+        {% assign title_parts = featured.title | split: ": " %}
+        <h1 class="hero__title">
+          {{ title_parts[0] }}{% if title_parts[1] %}<span>{{ title_parts[1] }}</span>{% endif %}
+        </h1>
+        <p class="hero__lede">{{ featured.summary }}</p>
+
+        <div class="hero__actions">
+          <a class="btn" href="{{ featured.url | relative_url }}">Event details {% include icon.html name="arrow-right" %}</a>
+          <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">All events</a>
+        </div>
+
+        {% capture featured_speakers %}
+          {% for speaker_id in featured.speakers %}
+            {% assign speaker = site.speakers | where: "ref", speaker_id | first %}
+            {{ speaker.title | default: speaker_id }}{% unless forloop.last %} · {% endunless %}
+          {% endfor %}
+        {% endcapture %}
+        {% assign featured_speakers = featured_speakers | strip %}
+
+        <dl class="hero__meta">
+          <div>
+            <dt>When</dt>
+            <dd>{{ featured.date | date: "%A, %-d %B" }}<br>{{ featured.start_time }}{% if featured.end_time %}–{{ featured.end_time }}{% endif %} · GMT{{ featured.utc_offset_label }}</dd>
+          </div>
+          <div>
+            <dt>Where</dt>
+            <dd>{% if featured.format == "online" %}Online{% else %}{{ featured.venue.name }}{% endif %}<br>{% if featured.format == "online" %}Live session{% else %}{{ featured.venue.address }}{% endif %}</dd>
+          </div>
+          {% if featured_speakers != "" %}
+          <div>
+            <dt>With</dt>
+            <dd>{{ featured_speakers }}</dd>
+          </div>
+          {% endif %}
+        </dl>
+      </div>
+
+      <div class="hero__visual" data-parallax-layer data-parallax-depth="0.24" data-parallax-max="52">
+        <a class="hero__poster" href="{{ featured.url | relative_url }}" aria-label="View {{ featured.title | escape }}">
+          {% include event-poster.html event=featured loading="eager" %}
+        </a>
+        <p class="hero__caption"><span>01</span> Next gathering · {{ featured.date | date: "%B %Y" }}</p>
+      </div>
+    {% else %}
+      <div class="hero__copy">
+        <p class="eyebrow">Majlis · {{ org.location }}</p>
+        <h1 class="hero__title">Gather.<span>Learn. Carry it home.</span></h1>
+        <p class="hero__lede">{{ site.description }}</p>
+        <div class="hero__actions">
+          <a class="btn" href="{{ '/schedule/' | relative_url }}">See the weekly rhythm</a>
+          <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Browse events</a>
+        </div>
+      </div>
+      <div class="hero__visual hero__visual--empty" data-parallax-layer data-parallax-depth="0.08" data-parallax-max="18">
+        <div class="hero__empty-card">
+          <span class="hero__empty-star" aria-hidden="true">✦</span>
+          <p>New dates are being prepared.</p>
+          <a class="text-link" href="mailto:{{ org.email }}">Ask what is next {% include icon.html name="arrow-right" %}</a>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+
+  {% if active_events.size > 0 %}
+  <div class="ticker">
+    <div class="container ticker__inner">
+      <span class="ticker__label">Next up</span>
+      <ul class="ticker__list">
+        {% for event in active_events limit: 3 %}
+          <li>
+            <a href="{{ event.url | relative_url }}">
+              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | date: "%-d %b" }}</time>
+              <span>{{ event.title }}</span>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  {% endif %}
+</section>
+
+<section class="section section--events" aria-labelledby="upcoming-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">On the calendar</p>
+        <h2 id="upcoming-heading">Upcoming gatherings</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/events/' | relative_url }}">Browse all events {% include icon.html name="arrow-right" %}</a>
+    </div>
+
+    {% if grid_events.size > 0 %}
+      <div class="event-grid">
+        {% for event in grid_events %}
+          {% include event-card.html event=event %}
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="empty-state">
+        <p>No gatherings are scheduled right now. New dates are added here as soon as they are confirmed.</p>
+        <a class="btn btn--ghost" href="{{ '/schedule/' | relative_url }}">See weekly programmes</a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="programmes-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Every week</p>
+        <h2 id="programmes-heading">The weekly rhythm</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/schedule/' | relative_url }}">Full schedule {% include icon.html name="arrow-right" %}</a>
+    </div>
+
+    {% if upcoming_classes.size > 0 %}
+      <div class="class-grid">
+        {% for class in upcoming_classes limit: 3 %}
+          {% include class-card.html class=class %}
+        {% endfor %}
+      </div>
+    {% else %}
+      <div class="empty-state"><p>Our regular programmes are being confirmed. Please check back soon.</p></div>
+    {% endif %}
+  </div>
+</section>
+
+{% if site.speakers.size > 0 %}
+<section class="section" aria-labelledby="speakers-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The people</p>
+        <h2 id="speakers-heading">Who you will learn with</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/speakers/' | relative_url }}">All speakers {% include icon.html name="arrow-right" %}</a>
+    </div>
+    <div class="people-grid">
+      {% for speaker in site.speakers limit: 3 %}
+        {% include speaker-card.html speaker=speaker %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if past_events.size > 0 %}
+<section class="section section--tint" aria-labelledby="archive-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">From the archive</p>
+        <h2 id="archive-heading">Recently gathered</h2>
+      </div>
+      <a class="link-arrow" href="{{ '/archive/' | relative_url }}">Open the archive {% include icon.html name="arrow-right" %}</a>
+    </div>
+
+    <ol class="archive-list">
+      {% for event in past_events limit: 3 %}
+        <li class="archive-list__item">
+          <time class="archive-list__date" datetime="{{ event.date | date: '%Y-%m-%d' }}">
+            <span>{{ event.date | date: "%b" }}</span>
+            <strong>{{ event.date | date: "%-d" }}</strong>
+            <span>{{ event.date | date: "%Y" }}</span>
+          </time>
+          {% assign archive_category = site.data.categories | where: "id", event.category | first %}
+          <div class="archive-list__body">
+            <p class="archive-list__kicker">{% if event.lifecycle == "completed" %}Past{% else %}{{ event.lifecycle | capitalize }}{% endif %}{% if event.category %} · {{ archive_category.label | default: event.category }}{% endif %}</p>
+            <h3><a href="{{ event.url | relative_url }}">{{ event.title }}</a></h3>
+            {% if event.recording_url %}<p class="archive-list__note">Recording available</p>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+{% endif %}
+
+<section class="section visit-section" aria-labelledby="visit-heading">
+  <div class="container visit-section__grid">
+    <div>
+      <p class="eyebrow">Visit us</p>
+      <h2 id="visit-heading">Come for a lecture.<br><em>Stay for tea.</em></h2>
+      <p class="visit-section__lede">No membership, no fee, and no need to arrive knowing anyone. Come as you are, sit where you are comfortable, and leave whenever you need to.</p>
+      <a class="btn" href="{{ '/contact/' | relative_url }}">Plan a visit {% include icon.html name="arrow-right" %}</a>
+    </div>
+    <div class="visit-section__details">
+      <div>
+        <h3>Where</h3>
+        <p>{{ org.venue.name }}<br>{{ org.venue.address }}</p>
+        {% if org.venue.maps_url %}<a class="text-link" href="{{ org.venue.maps_url }}" rel="noopener">Directions {% include icon.html name="external" %}</a>{% endif %}
+      </div>
+      <div>
+        <h3>Questions</h3>
+        <p><a href="mailto:{{ org.email }}">{{ org.email }}</a></p>
+      </div>
+      <div>
+        <h3>What to expect</h3>
+        <ul class="check-list">
+          <li>{% include icon.html name="check" %} Doors open 30 minutes before a session.</li>
+          <li>{% include icon.html name="check" %} Prayer space and step-free access.</li>
+          <li>{% include icon.html name="check" %} Families welcome; children stay with a guardian.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

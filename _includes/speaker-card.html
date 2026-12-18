@@ -1,0 +1,30 @@
+{% assign speaker = include.speaker %}
+{% assign speaker_events = "" | split: "" %}
+{% for event in site.events %}
+  {% if event.speakers contains speaker.ref %}
+    {% assign speaker_events = speaker_events | push: event %}
+  {% endif %}
+{% endfor %}
+{% assign speaker_upcoming = speaker_events | where: "is_active", true | sort: "sort_key" %}
+{% assign next_event = speaker_upcoming.first %}
+
+<article class="person-card">
+  {% if speaker.portrait %}
+    <div class="person-card__avatar person-card__avatar--photo">
+      <img src="{{ speaker.portrait | relative_url }}" alt="Portrait of {{ speaker.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
+    </div>
+  {% else %}
+    <div class="person-card__avatar" aria-hidden="true">{{ speaker.initials | default: "M" }}</div>
+  {% endif %}
+  <div class="person-card__body">
+    <p class="person-card__role">{{ speaker.role | default: "Teacher" }}</p>
+    <h3><a href="{{ speaker.url | relative_url }}">{{ speaker.title }}</a></h3>
+    {% if speaker.focus %}<p class="person-card__focus">{{ speaker.focus }}</p>{% endif %}
+    {% if speaker.bio %}<p class="person-card__bio">{{ speaker.bio }}</p>{% endif %}
+    {% if next_event %}
+      <p class="person-card__next">Next: <a href="{{ next_event.url | relative_url }}">{{ next_event.title }}</a> · {{ next_event.date | date: "%-d %b" }}</p>
+    {% else %}
+      <p class="person-card__next">No upcoming appearances listed.</p>
+    {% endif %}
+  </div>
+</article>

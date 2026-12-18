@@ -1,0 +1,31 @@
+{% assign class = include.class %}
+{% assign teacher = site.speakers | where: "ref", class.teacher | first %}
+{% assign format = site.data.formats | where: "id", class.format | first %}
+
+<article class="class-card">
+  <div class="class-card__time">
+    <span class="class-card__start">{{ class.start_time }}</span>
+    <span class="class-card__end">{{ class.end_time }}</span>
+  </div>
+  <div class="class-card__body">
+    <p class="class-card__kicker">
+      <span>{{ class.recurrence }}</span>
+      <span>{{ format.label | default: class.format }}</span>
+      <span>{{ class.timezone }}</span>
+    </p>
+    <h3>{{ class.title }}</h3>
+    {% if class.description %}<p class="class-card__description">{{ class.description }}</p>{% endif %}
+    <p class="class-card__meta">
+      {% if teacher %}<a href="{{ teacher.url | relative_url }}">{{ teacher.title }}</a>{% endif %}
+      <span aria-hidden="true">·</span>
+      <span>{% if class.format == "online" %}{{ class.online_note | default: "Online" }}{% else %}{{ class.venue.name }}{% endif %}</span>
+    </p>
+    {% if class.exceptions.size > 0 %}
+      <ul class="class-card__exceptions">
+        {% for exception in class.exceptions %}
+          <li><strong>No class {{ exception.date | date: "%-d %b" }}:</strong> {{ exception.note }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+</article>

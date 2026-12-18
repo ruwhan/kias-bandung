@@ -1,0 +1,59 @@
+{% assign event = include.event %}
+{% assign category = site.data.categories | where: "id", event.category | first %}
+{% assign format = site.data.formats | where: "id", event.format | first %}
+{% assign venue = event.venue.name | default: "Online" %}
+{% if event.format == "online" %}{% assign venue = "Online" %}{% endif %}
+
+{% capture speaker_names %}
+  {% for speaker_id in event.speakers %}
+    {% assign speaker = site.speakers | where: "ref", speaker_id | first %}
+    {{ speaker.title | default: speaker_id }}{% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+{% endcapture %}
+{% assign speaker_names = speaker_names | strip %}
+
+{% assign state = "past" %}
+{% if event.is_upcoming_list %}{% assign state = "upcoming" %}{% endif %}
+
+<article class="event-card" data-event-card
+  data-title="{{ event.title | escape }}"
+  data-speakers="{{ speaker_names | escape }}"
+  data-venue="{{ venue | escape }}"
+  data-category="{{ event.category | escape }}"
+  data-format="{{ event.format | escape }}"
+  data-state="{{ state }}"
+  data-status="{{ event.lifecycle | escape }}">
+  <a class="event-card__media" href="{{ event.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    {% include event-poster.html event=event %}
+    {% if event.lifecycle == "postponed" or event.lifecycle == "cancelled" or event.lifecycle == "ongoing" %}
+      <span class="event-card__status event-card__status--{{ event.lifecycle }}">
+        {% if event.lifecycle == "ongoing" %}Happening now{% else %}{{ event.lifecycle | capitalize }}{% endif %}
+      </span>
+    {% endif %}
+  </a>
+  <div class="event-card__body">
+    <p class="event-card__kicker">
+      <span>{{ category.label | default: event.category }}</span>
+      <span class="event-card__format">
+        {% if event.format == "online" %}{% include icon.html name="video" %} Online{% else %}{{ format.label | default: event.format }}{% endif %}
+      </span>
+    </p>
+    <h3 class="event-card__title"><a href="{{ event.url | relative_url }}">{{ event.title }}</a></h3>
+    <p class="event-card__meta">
+      {% if event.lifecycle == "postponed" %}
+        <span>New date to be announced</span>
+      {% else %}
+        <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | date: "%a, %-d %b %Y" }}</time>
+        <span aria-hidden="true">·</span>
+        <span>{{ event.start_time }}{% if event.end_time %}–{{ event.end_time }}{% endif %}</span>
+      {% endif %}
+    </p>
+    <p class="event-card__venue">
+      {% if event.format == "online" %}{% include icon.html name="video" %}{% else %}{% include icon.html name="pin" %}{% endif %}
+      {{ venue }}
+    </p>
+    {% if speaker_names != "" %}
+      <p class="event-card__speakers">{{ speaker_names }}</p>
+    {% endif %}
+  </div>
+</article>

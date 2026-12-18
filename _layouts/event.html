@@ -1,0 +1,223 @@
+---
+layout: default
+---
+
+{% assign event = page %}
+{% assign org = site.data.organization %}
+{% assign category = site.data.categories | where: "id", event.category | first %}
+{% assign format = site.data.formats | where: "id", event.format | first %}
+{% assign series = site.series | where: "ref", event.series | first %}
+{% assign current_event_url = event.url %}
+{% assign has_ended = false %}
+{% if event.lifecycle == "completed" %}{% assign has_ended = true %}{% endif %}
+{% assign is_open = false %}
+{% if event.lifecycle == "upcoming" or event.lifecycle == "ongoing" %}{% assign is_open = true %}{% endif %}
+
+{% include event-schema.html event=event %}
+
+<article class="event-page">
+  <header class="event-hero" data-parallax>
+    <div class="event-hero__pattern" aria-hidden="true" data-parallax-layer data-parallax-depth="-0.09" data-parallax-max="26"></div>
+    <div class="event-hero__ornament" aria-hidden="true" data-parallax-layer data-parallax-depth="-0.1" data-parallax-max="30"></div>
+    <div class="container">
+      <div class="event-hero__top">
+        <a class="back-link" href="{{ '/events/' | relative_url }}">&larr; All events</a>
+        <p class="eyebrow">{% include icon.html name="calendar" %} {{ event.date | date: "%B %Y" }}</p>
+      </div>
+
+      {% include event-status.html event=event %}
+
+      <div class="event-hero__grid">
+        <div class="event-hero__copy">
+          <p class="event-hero__kicker">
+            {{ category.label | default: event.category }}
+            <span aria-hidden="true">·</span>
+            {{ format.label | default: event.format }}
+          </p>
+          <h1>{{ event.title }}</h1>
+          {% if event.summary %}<p class="event-hero__lede">{{ event.summary }}</p>{% endif %}
+
+          <div class="event-hero__actions">
+            {% if is_open and event.registration_url %}
+              <a class="btn" href="{{ event.registration_url }}"{% if event.registration_url contains 'http' %} target="_blank" rel="noopener"{% endif %}>
+                Register {% if event.registration_url contains 'http' %}{% include icon.html name="external" %}{% else %}{% include icon.html name="arrow-right" %}{% endif %}
+              </a>
+            {% elsif is_open %}
+              <span class="event-hero__free">Free to attend · No registration needed</span>
+            {% elsif event.lifecycle == "completed" and event.recording_url %}
+              <a class="btn" href="{{ event.recording_url }}">Watch the recording</a>
+            {% elsif event.lifecycle == "cancelled" or event.lifecycle == "postponed" %}
+              <a class="btn btn--ghost" href="mailto:{{ org.email }}">Ask a question</a>
+            {% endif %}
+
+            {% if is_open and event.livestream_url %}
+              <a class="btn btn--ghost" href="{{ event.livestream_url }}" rel="noopener">Join livestream {% include icon.html name="external" %}</a>
+            {% endif %}
+            {% if event.venue.maps_url %}
+              <a class="btn btn--ghost" href="{{ event.venue.maps_url }}" rel="noopener">Directions {% include icon.html name="external" %}</a>
+            {% endif %}
+          </div>
+        </div>
+
+        <div class="event-hero__poster" data-parallax-layer data-parallax-depth="0.18" data-parallax-max="44">
+          {% include event-poster.html event=event loading="eager" %}
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container event-page__layout">
+    <div class="event-page__main">
+      <section class="prose event-description">
+        {{ content }}
+      </section>
+
+      {% if event.agenda.size > 0 %}
+      <section class="event-block" aria-labelledby="agenda-heading">
+        <p class="eyebrow">The shape of the session</p>
+        <h2 id="agenda-heading">Agenda</h2>
+        <ol class="agenda">
+          {% for item in event.agenda %}
+            <li class="agenda__item">
+              <span class="agenda__time">{{ item.time }}</span>
+              <span class="agenda__title">{{ item.title }}</span>
+            </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+
+      {% if event.speakers.size > 0 %}
+      <section class="event-block" aria-labelledby="speakers-heading">
+        <p class="eyebrow">With</p>
+        <h2 id="speakers-heading">Speakers</h2>
+        <div class="speaker-list">
+          {% for speaker_id in event.speakers %}
+            {% assign speaker = site.speakers | where: "ref", speaker_id | first %}
+            {% if speaker %}
+            <article class="speaker-list__item">
+              <div class="person-card__avatar" aria-hidden="true">{{ speaker.initials | default: "M" }}</div>
+              <div>
+                <p class="person-card__role">{{ speaker.role | default: "Teacher" }}</p>
+                <h3><a href="{{ speaker.url | relative_url }}">{{ speaker.title }}</a></h3>
+                {% if speaker.bio %}<p>{{ speaker.bio }}</p>{% endif %}
+              </div>
+            </article>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if event.series %}
+        {% if series %}
+        <section class="event-block" aria-labelledby="series-heading">
+          <p class="eyebrow">Part of a series</p>
+          <h2 id="series-heading">Continue the thread</h2>
+          <a class="series-callout" href="{{ series.url | relative_url }}">
+            {% if series.artwork %}
+              <img src="{{ series.artwork | relative_url }}" alt="" width="800" height="1200" loading="lazy" decoding="async">
+            {% endif %}
+            <span>
+              <strong>{{ series.title }}</strong>
+              <span>{{ series.description }}</span>
+            </span>
+            {% include icon.html name="arrow-right" %}
+          </a>
+        </section>
+        {% endif %}
+      {% endif %}
+    </div>
+
+    <aside class="event-page__aside" aria-labelledby="details-heading">
+      <h2 id="details-heading">Details</h2>
+      <dl class="detail-list">
+        <div>
+          <dt>{% if event.lifecycle == "postponed" %}Original date{% else %}Date{% endif %}</dt>
+          <dd>
+            {% if event.end_date %}
+              {{ event.date | date: "%-d %b" }} – {{ event.end_date | date: "%-d %b %Y" }}
+            {% else %}
+              {{ event.date | date: "%A, %-d %B %Y" }}
+            {% endif %}
+          </dd>
+        </div>
+        <div>
+          <dt>{% if event.lifecycle == "postponed" %}Original time{% else %}Time{% endif %}</dt>
+          <dd>{{ event.start_time }}{% if event.end_time %}–{{ event.end_time }}{% endif %}<br><span class="muted">{{ event.timezone }} · GMT{{ event.utc_offset_label }}</span></dd>
+        </div>
+        {% if event.format == "online" %}
+        <div>
+          <dt>Format</dt>
+          <dd>Online{% if event.online_note %}<br><span class="muted">{{ event.online_note }}</span>{% endif %}</dd>
+        </div>
+        {% else %}
+        <div>
+          <dt>Venue</dt>
+          <dd>
+            {{ event.venue.name }}<br>
+            <span class="muted">{{ event.venue.address }}</span>
+            {% if event.venue.maps_url %}<br><a href="{{ event.venue.maps_url }}" rel="noopener">Directions {% include icon.html name="external" %}</a>{% endif %}
+          </dd>
+        </div>
+        {% endif %}
+        {% if event.format == "hybrid" %}
+        <div>
+          <dt>Online</dt>
+          <dd>
+            Hybrid event
+            {% if event.online_note %}<br><span class="muted">{{ event.online_note }}</span>{% endif %}
+            {% if event.livestream_url %}<br><a href="{{ event.livestream_url }}" rel="noopener">Join livestream {% include icon.html name="external" %}</a>{% endif %}
+          </dd>
+        </div>
+        {% endif %}
+        {% if event.registration_url %}
+        <div>
+          <dt>Registration</dt>
+          <dd>{% if is_open %}<a href="{{ event.registration_url }}">Register</a>{% else %}Closed{% endif %}</dd>
+        </div>
+        {% endif %}
+        {% if event.recording_url %}
+        <div>
+          <dt>Recording</dt>
+          <dd><a href="{{ event.recording_url }}">Watch {% include icon.html name="play" %}</a></dd>
+        </div>
+        {% endif %}
+      </dl>
+
+      {% if event.tags.size > 0 %}
+      <ul class="tag-list" aria-label="Tags">
+        {% for tag in event.tags %}<li>{{ tag }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+
+      {% if event.demo %}
+        <p class="demo-note">Demonstration event. All details are fictional and should be replaced before publishing.</p>
+      {% endif %}
+    </aside>
+  </div>
+
+  {% if event.series %}
+    {% assign series_events = site.events | where: "series", event.series | sort: "sort_key" %}
+    {% if series_events.size > 1 %}
+    <section class="section section--tint" aria-labelledby="related-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">More in this series</p>
+            <h2 id="related-heading">{{ series.title | default: "Related gatherings" }}</h2>
+          </div>
+          <a class="link-arrow" href="{{ series.url | relative_url }}">All sessions {% include icon.html name="arrow-right" %}</a>
+        </div>
+        <div class="event-grid event-grid--three">
+          {% for related in series_events limit: 4 %}
+            {% if related.url != current_event_url %}
+              {% include event-card.html event=related %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}
+  {% endif %}
+</article>

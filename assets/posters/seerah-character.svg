@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1200" viewBox="0 0 800 1200" role="img" aria-label="Poster for The Prophet's Character, an evening of seerah">
+  <defs>
+    <radialGradient id="warm" cx="50%" cy="18%" r="80%">
+      <stop offset="0" stop-color="#33261B"/>
+      <stop offset=".62" stop-color="#1B1410"/>
+      <stop offset="1" stop-color="#0F0C0A"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#warm)"/>
+  <g fill="none" stroke="#C9A45C">
+    <path d="M120 760V430c0-155 125-280 280-280s280 125 280 280v330" stroke-width="1.4" opacity=".4"/>
+    <path d="M168 760V440c0-128 104-232 232-232s232 104 232 232v320" stroke-width=".7" opacity=".25"/>
+    <circle cx="400" cy="330" r="96" stroke-width=".8" opacity=".35"/>
+    <circle cx="400" cy="330" r="58" stroke-width=".8" opacity=".45"/>
+    <path d="M400 272a58 58 0 1 0 0 116 48 48 0 1 1 0-116" fill="#C9A45C" stroke="none" opacity=".55"/>
+  </g>
+  <g fill="#C9A45C" opacity=".55">
+    <circle cx="244" cy="250" r="2.5"/><circle cx="556" cy="250" r="2.5"/>
+    <circle cx="212" cy="372" r="2.5"/><circle cx="588" cy="372" r="2.5"/>
+    <circle cx="244" cy="494" r="2.5"/><circle cx="556" cy="494" r="2.5"/>
+  </g>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#C9A45C">
+    <text x="64" y="92" font-size="15" letter-spacing="5">MAJLIS · AN EVENING OF SEERAH</text>
+    <line x1="64" y1="118" x2="330" y2="118" stroke="#C9A45C" stroke-width="1.2" opacity=".55"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#F5F0E6">
+    <text x="60" y="876" font-size="76" letter-spacing="-2">THE PROPHET'S</text>
+    <text x="60" y="958" font-size="76" letter-spacing="-2">CHARACTER</text>
+    <text x="64" y="1020" font-size="27" font-style="italic" fill="#DCC79C">Mercy, gentleness, and good company</text>
+  </g>
+
+  <line x1="64" y1="1062" x2="736" y2="1062" stroke="#C9A45C" stroke-width=".7" opacity=".35"/>
+  <g font-family="Helvetica, Arial, sans-serif" fill="#F5F0E6">
+    <text x="64" y="1104" font-size="14" letter-spacing="2" opacity=".6">4 OCTOBER 2026</text>
+    <text x="64" y="1130" font-size="14" letter-spacing="2" opacity=".6">19:30 – 21:00 · GMT+7</text>
+    <text x="440" y="1104" font-size="14" letter-spacing="2" opacity=".6">USTADHA MARYAM YUSUF</text>
+    <text x="440" y="1130" font-size="14" letter-spacing="2" opacity=".6">AL-AMANAH HALL</text>
+    <text x="64" y="1168" font-size="13" letter-spacing="3" fill="#C9A45C">PART OF THE SEERAH SERIES</text>
+  </g>
+</svg>
