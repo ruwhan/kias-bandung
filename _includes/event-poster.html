@@ -3,11 +3,12 @@
 <div class="poster{% if include.class %} {{ include.class }}{% endif %}">
   <img
     src="{{ event.poster | relative_url }}"
-    {% if event.poster_2x %}srcset="{{ event.poster | relative_url }} 1x, {{ event.poster_2x | relative_url }} 2x"{% endif %}
+    {% if event.poster_2x %}srcset="{{ event.poster | relative_url }} 1024w, {{ event.poster_2x | relative_url }} 2048w" sizes="{{ include.sizes | default: '(min-width: 1101px) 286px, (min-width: 761px) 30vw, (min-width: 561px) 45vw, 92vw' }}"{% endif %}
     alt="{{ event.poster_alt | default: event.title | escape }}"
     width="800"
     height="1200"
     loading="{{ include.loading | default: 'lazy' }}"
+    {% if include.loading == 'eager' %}fetchpriority="high"{% endif %}
     decoding="async">
 </div>
 {% else %}

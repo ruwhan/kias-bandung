@@ -243,6 +243,38 @@ passes `base_path` to Jekyll. For a local build under a subpath, use
 `bundle exec jekyll build --baseurl /repository` and pass the same value to the link
 checker.
 
+## Lighthouse and performance checks
+
+Run Lighthouse against a **production build** served from `_site/`, never against
+the Jekyll development/LiveReload server (`bundle exec jekyll serve`). The dev
+server injects `livereload.js` and a WebSocket, and does not provide production
+compression or cache headers, which distorts Lighthouse results.
+
+```sh
+JEKYLL_ENV=production bundle exec jekyll build
+! grep -RqiE 'livereload|35730' _site
+npx serve _site -l 4173
+```
+
+The `_site` output must contain no LiveReload script or WebSocket references; do
+not serve it with `--livereload`. Verify the served page before auditing:
+
+```sh
+curl -s http://127.0.0.1:4173/ | grep -iE 'livereload|35730' && echo 'FAIL: LiveReload detected'
+```
+
+Then run Lighthouse against the static server (or a real deployment preview),
+for example:
+
+```sh
+CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+  npx --yes lighthouse@12 http://127.0.0.1:4173/ \
+  --only-categories=performance,accessibility,best-practices,seo
+```
+
+Check at least the home page, `/events/`, an event detail page, and `/speakers/`.
+Record the URL, Lighthouse version, form factor, and scores in the report.
+
 ## AI-assisted publishing with OpenCode or DeepSeek
 
 Use a prompt like:

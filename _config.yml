@@ -84,6 +84,7 @@ exclude:
   - README.md
   - CONTRIBUTING.md
   - SPEC.md
+  - AGENTS.md
   - Gemfile
   - Gemfile.lock
   - scripts

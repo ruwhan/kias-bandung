@@ -26,6 +26,18 @@ use the `t` and `ldate` Liquid filters from `_plugins/i18n.rb`; set `lang: en` i
 `_config.yml` to switch the interface and dates to English. Content files remain
 in the language they are authored in.
 
+## Lighthouse checks
+
+Test Lighthouse against a production build served from `_site/`, not the
+development/LiveReload server:
+
+```sh
+JEKYLL_ENV=production bundle exec jekyll build
+npx serve _site -l 4173
+```
+
+See `AGENTS.md` and `CONTRIBUTING.md` for the full checklist.
+
 ## Content model
 
 | Path | Purpose |

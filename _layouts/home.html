@@ -70,7 +70,7 @@ layout: default
 
       <div class="hero__visual" data-parallax-layer data-parallax-depth="0.24" data-parallax-max="52">
         <a class="hero__poster" href="{{ featured.url | relative_url }}" aria-label="{{ 'home.view_poster' | t }} {{ featured.title | escape }}">
-          {% include event-poster.html event=featured loading="eager" %}
+          {% include event-poster.html event=featured loading="eager" sizes="(min-width: 1101px) 430px, (min-width: 761px) 38vw, 330px" %}
         </a>
         <p class="hero__caption"><span>01</span> {{ 'home.next_gathering' | t }} · {{ featured.date | ldate: "month_year" }}</p>
       </div>
