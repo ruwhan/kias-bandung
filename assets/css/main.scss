@@ -1246,6 +1246,10 @@ html.js [data-parallax-layer] {
   gap: 1.1rem;
 }
 
+.people-grid--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
 .person-card {
   display: grid;
   grid-template-columns: auto 1fr;

@@ -6,6 +6,16 @@ layout: default
 {% assign active_events = site.events | where: "is_active", true | sort: "sort_key" %}
 {% assign featured = active_events | where: "featured", true | first %}
 {% assign featured = featured | default: active_events.first %}
+{% assign home_speakers = "" | split: "" %}
+{% if featured %}
+  {% for speaker_id in featured.speakers %}
+    {% assign speaker = site.speakers | where: "ref", speaker_id | first %}
+    {% if speaker %}{% assign home_speakers = home_speakers | push: speaker %}{% endif %}
+  {% endfor %}
+{% endif %}
+{% if home_speakers.size == 0 %}
+  {% assign home_speakers = site.speakers | where_exp: "speaker", "speaker.demo != true" %}
+{% endif %}
 {% assign grid_events = active_events | slice: 0, 4 %}
 {% assign upcoming_classes = site.classes | sort: "day_order" %}
 {% assign past_events = site.events | where: "is_past", true | sort: "sort_key" | reverse %}
@@ -150,7 +160,7 @@ layout: default
   </div>
 </section>
 
-{% if site.speakers.size > 0 %}
+{% if home_speakers.size > 0 %}
 <section class="section" aria-labelledby="speakers-heading">
   <div class="container">
     <div class="section-head">
@@ -160,8 +170,8 @@ layout: default
       </div>
       <a class="link-arrow" href="{{ '/speakers/' | relative_url }}">All speakers {% include icon.html name="arrow-right" %}</a>
     </div>
-    <div class="people-grid">
-      {% for speaker in site.speakers limit: 3 %}
+    <div class="people-grid{% if home_speakers.size >= 4 %} people-grid--four{% endif %}">
+      {% for speaker in home_speakers limit: 4 %}
         {% include speaker-card.html speaker=speaker %}
       {% endfor %}
     </div>

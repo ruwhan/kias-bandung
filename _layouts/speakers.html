@@ -12,9 +12,10 @@ layout: default
 
 <div class="container page-body page-body--wide">
   <h2 class="sr-only">All speakers</h2>
-  {% if site.speakers.size > 0 %}
+  {% assign listed_speakers = site.speakers | where_exp: "speaker", "speaker.demo != true" %}
+  {% if listed_speakers.size > 0 %}
     <div class="people-grid people-grid--wide">
-      {% for speaker in site.speakers %}
+      {% for speaker in listed_speakers %}
         {% include speaker-card.html speaker=speaker %}
       {% endfor %}
     </div>

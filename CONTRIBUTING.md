@@ -85,6 +85,7 @@ in feeds and structured data.
 | `category` | yes | Id from `_data/categories.yml` |
 | `format` | yes | `in_person`, `online`, or `hybrid` |
 | `poster` | recommended | Local `/assets/...` path; a fallback is used if absent |
+| `poster_2x` | optional | Higher-resolution local `/assets/...` path, served as `2x` in the image `srcset` |
 | `poster_alt` | required with a poster | Describe the artwork, not the event |
 | `venue` | in person / hybrid | `name` and `address`; `maps_url` optional |
 | `speakers` | optional | Array of refs from `_speakers/` |

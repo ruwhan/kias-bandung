@@ -9,6 +9,7 @@ status: scheduled
 category: seminar
 format: in_person
 poster: /assets/posters/ya-robb-satukan-hati-kami.webp
+poster_2x: /assets/posters/ya-robb-satukan-hati-kami-2048.webp
 poster_alt: "Poster with a sunset mosque scene inside an ornate gold arch, advertising Kajian Islam Ilmiah Priangan and a four-session rundown."
 venue:
   name: Masjid Agung Cimahi (MAC)

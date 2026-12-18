@@ -2,7 +2,6 @@
 ref: muhammad-umar-as-sewed
 title: "Al Ustadz Muhammad bin Umar As Sewed"
 role: Teacher
-focus: "Aqidah, manhaj, tafsir, and sirah"
 initials: MS
 bio: >-
   Abu Ibrahim Muhammad bin Umar bin Ahmad As Sewed is a teacher and the

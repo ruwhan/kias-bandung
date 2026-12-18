@@ -1,14 +1,16 @@
 ---
 ref: qomar-zainuddin-abdullah
 title: "Al Ustadz Qomar Zainuddin Abdullah, Lc"
-role: Speaker
-focus: "Ukhuwah and unity"
+role: Teacher
 initials: QA
 bio: >-
-  Listed on the Kajian Islam Ilmiah Priangan poster as the speaker for Sesi 3,
-  "Merajut Ukhuwah di Tengah Perbedaan", with the honorific hafizhahullah.
+  Qomar Zainuddin Abdullah is a teacher and the pengasuh of Pondok Pesantren
+  Daarul Atsar in Kedu, Temanggung, Central Java. His work focuses on manhaj
+  and aqidah, and he is listed as a speaker at Kajian Islam Ilmiah Priangan.
 website:
 demo: false
 ---
 
-Al Ustadz Qomar Zainuddin Abdullah, Lc (hafizhahullah) is listed as the speaker for Sesi 3 of Kajian Islam Ilmiah Priangan, "Ya Robb... Satukan Hati Kami dalam Kebaikan-Mu", on 26 December 2026.
+Al Ustadz Qomar Zainuddin Abdullah, Lc (hafizhahullah) is the pengasuh of Pondok Pesantren Daarul Atsar in Salamsari, Kedu, Temanggung, Central Java. His writings have appeared in Majalah Asy Syariah, where he has served as editor-in-chief, with a focus on manhaj and aqidah.
+
+He is listed as a speaker at Kajian Islam Ilmiah Priangan on 26 December 2026.

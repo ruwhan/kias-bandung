@@ -3,6 +3,7 @@
 <div class="poster{% if include.class %} {{ include.class }}{% endif %}">
   <img
     src="{{ event.poster | relative_url }}"
+    {% if event.poster_2x %}srcset="{{ event.poster | relative_url }} 1x, {{ event.poster_2x | relative_url }} 2x"{% endif %}
     alt="{{ event.poster_alt | default: event.title | escape }}"
     width="800"
     height="1200"
