@@ -1,6 +1,6 @@
 ---
-title: "Walking the Seerah: A Youth Hike"
-summary: "A morning walk for young people, pairing conversation with stories from the seerah."
+title: "Menapaki Jejak Seerah: Hiking Pemuda"
+summary: "Jalan pagi untuk remaja dan pemuda, memadukan percakapan dengan kisah-kisah seerah."
 date: 2026-11-07
 start_time: "07:00"
 end_time: "11:00"
@@ -9,7 +9,7 @@ status: postponed
 category: gathering
 format: in_person
 poster: /assets/posters/youth-hike.png
-poster_alt: "Forest green poster with topographic lines, the title Walking the Seerah, and a postponed stamp."
+poster_alt: "Poster hijau hutan dengan garis topografi, judul Menapaki Jejak Seerah, dan stempel ditunda."
 venue:
   name: Riverside Trail
   address: Jakarta
@@ -23,18 +23,18 @@ recording_url:
 featured: false
 demo: true
 tags:
-  - youth
-  - outdoors
+  - pemuda
+  - luar ruang
   - seerah
 ---
 
-This hike has been postponed while we confirm a new route and date. The original date is no longer valid.
+Hiking ini ditunda sementara kami memastikan rute dan tanggal baru. Tanggal semula tidak lagi berlaku.
 
-We will share the new date here and on the schedule as soon as it is confirmed. If you were planning to come, thank you for your patience — the walk is still happening, just not yet.
+Kami akan membagikan tanggal baru di sini dan di jadwal begitu dikonfirmasi. Jika Anda berencana datang, terima kasih atas kesabarannya — jalan-jalannya tetap akan berlangsung, hanya belum saat ini.
 
-## What to expect when it returns
+## Yang dapat diharapkan saat digelar kembali
 
-- A gentle morning walk suitable for older children and teenagers.
-- Short reflections from the seerah at stopping points along the way.
-- Bring water, comfortable shoes, and a light layer.
-- A parent or guardian should accompany younger participants.
+- Jalan pagi santai yang cocok untuk anak yang lebih besar dan remaja.
+- Refleksi singkat dari seerah di titik-titik perhentian sepanjang jalan.
+- Bawa air, sepatu yang nyaman, dan lapisan pakaian tipis.
+- Orang tua atau pendamping mendampingi peserta yang lebih muda.

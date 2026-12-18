@@ -28,8 +28,8 @@ layout: default
       <div class="hero__copy">
         <p class="eyebrow">
           <span class="eyebrow__dot" aria-hidden="true"></span>
-          Featured gathering
-          <span class="hero__date">{{ featured.date | date: "%-d %b" }}</span>
+          {{ 'home.featured' | t }}
+          <span class="hero__date">{{ featured.date | ldate: "date_short_no_year" }}</span>
         </p>
         {% assign title_parts = featured.title | split: ": " %}
         <h1 class="hero__title">
@@ -38,8 +38,8 @@ layout: default
         <p class="hero__lede">{{ featured.summary }}</p>
 
         <div class="hero__actions">
-          <a class="btn" href="{{ featured.url | relative_url }}">Event details {% include icon.html name="arrow-right" %}</a>
-          <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">All events</a>
+          <a class="btn" href="{{ featured.url | relative_url }}">{{ 'home.event_details' | t }} {% include icon.html name="arrow-right" %}</a>
+          <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">{{ 'home.all_events' | t }}</a>
         </div>
 
         {% capture featured_speakers %}
@@ -52,16 +52,16 @@ layout: default
 
         <dl class="hero__meta">
           <div>
-            <dt>When</dt>
-            <dd>{{ featured.date | date: "%A, %-d %B" }}<br>{{ featured.start_time }}{% if featured.end_time %}–{{ featured.end_time }}{% endif %} · GMT{{ featured.utc_offset_label }}</dd>
+            <dt>{{ 'home.when' | t }}</dt>
+            <dd>{{ featured.date | ldate: "day_long_no_year" }}<br>{{ featured.start_time }}{% if featured.end_time %}–{{ featured.end_time }}{% endif %} · GMT{{ featured.utc_offset_label }}</dd>
           </div>
           <div>
-            <dt>Where</dt>
-            <dd>{% if featured.format == "online" %}Online{% else %}{{ featured.venue.name }}{% endif %}<br>{% if featured.format == "online" %}Live session{% else %}{{ featured.venue.address }}{% endif %}</dd>
+            <dt>{{ 'home.where' | t }}</dt>
+            <dd>{% if featured.format == "online" %}{{ 'home.online' | t }}{% else %}{{ featured.venue.name }}{% endif %}<br>{% if featured.format == "online" %}{{ 'home.live_session' | t }}{% else %}{{ featured.venue.address }}{% endif %}</dd>
           </div>
           {% if featured_speakers != "" %}
           <div>
-            <dt>With</dt>
+            <dt>{{ 'home.with' | t }}</dt>
             <dd>{{ featured_speakers }}</dd>
           </div>
           {% endif %}
@@ -69,26 +69,26 @@ layout: default
       </div>
 
       <div class="hero__visual" data-parallax-layer data-parallax-depth="0.24" data-parallax-max="52">
-        <a class="hero__poster" href="{{ featured.url | relative_url }}" aria-label="View {{ featured.title | escape }}">
+        <a class="hero__poster" href="{{ featured.url | relative_url }}" aria-label="{{ 'home.view_poster' | t }} {{ featured.title | escape }}">
           {% include event-poster.html event=featured loading="eager" %}
         </a>
-        <p class="hero__caption"><span>01</span> Next gathering · {{ featured.date | date: "%B %Y" }}</p>
+        <p class="hero__caption"><span>01</span> {{ 'home.next_gathering' | t }} · {{ featured.date | ldate: "month_year" }}</p>
       </div>
     {% else %}
       <div class="hero__copy">
         <p class="eyebrow">Majlis · {{ org.location }}</p>
-        <h1 class="hero__title">Gather.<span>Learn. Carry it home.</span></h1>
+        <h1 class="hero__title">{{ 'home.fallback_title_1' | t }}<span>{{ 'home.fallback_title_2' | t }}</span></h1>
         <p class="hero__lede">{{ site.description }}</p>
         <div class="hero__actions">
-          <a class="btn" href="{{ '/schedule/' | relative_url }}">See the weekly rhythm</a>
-          <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Browse events</a>
+          <a class="btn" href="{{ '/schedule/' | relative_url }}">{{ 'home.fallback_weekly' | t }}</a>
+          <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">{{ 'home.fallback_browse' | t }}</a>
         </div>
       </div>
       <div class="hero__visual hero__visual--empty" data-parallax-layer data-parallax-depth="0.08" data-parallax-max="18">
         <div class="hero__empty-card">
           <span class="hero__empty-star" aria-hidden="true">✦</span>
-          <p>New dates are being prepared.</p>
-          <a class="text-link" href="mailto:{{ org.email }}">Ask what is next {% include icon.html name="arrow-right" %}</a>
+          <p>{{ 'home.empty_dates' | t }}</p>
+          <a class="text-link" href="mailto:{{ org.email }}">{{ 'home.ask_next' | t }} {% include icon.html name="arrow-right" %}</a>
         </div>
       </div>
     {% endif %}
@@ -97,12 +97,12 @@ layout: default
   {% if active_events.size > 0 %}
   <div class="ticker">
     <div class="container ticker__inner">
-      <span class="ticker__label">Next up</span>
+      <span class="ticker__label">{{ 'home.next_up' | t }}</span>
       <ul class="ticker__list">
         {% for event in active_events limit: 3 %}
           <li>
             <a href="{{ event.url | relative_url }}">
-              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | date: "%-d %b" }}</time>
+              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | ldate: "date_short_no_year" }}</time>
               <span>{{ event.title }}</span>
             </a>
           </li>
@@ -117,10 +117,10 @@ layout: default
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="eyebrow">On the calendar</p>
-        <h2 id="upcoming-heading">Upcoming gatherings</h2>
+        <p class="eyebrow">{{ 'home.upcoming_eyebrow' | t }}</p>
+        <h2 id="upcoming-heading">{{ 'home.upcoming_heading' | t }}</h2>
       </div>
-      <a class="link-arrow" href="{{ '/events/' | relative_url }}">Browse all events {% include icon.html name="arrow-right" %}</a>
+      <a class="link-arrow" href="{{ '/events/' | relative_url }}">{{ 'home.browse_all' | t }} {% include icon.html name="arrow-right" %}</a>
     </div>
 
     {% if grid_events.size > 0 %}
@@ -131,8 +131,8 @@ layout: default
       </div>
     {% else %}
       <div class="empty-state">
-        <p>No gatherings are scheduled right now. New dates are added here as soon as they are confirmed.</p>
-        <a class="btn btn--ghost" href="{{ '/schedule/' | relative_url }}">See weekly programmes</a>
+        <p>{{ 'home.no_upcoming' | t }}</p>
+        <a class="btn btn--ghost" href="{{ '/schedule/' | relative_url }}">{{ 'home.see_weekly' | t }}</a>
       </div>
     {% endif %}
   </div>
@@ -142,10 +142,10 @@ layout: default
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="eyebrow">Every week</p>
-        <h2 id="programmes-heading">The weekly rhythm</h2>
+        <p class="eyebrow">{{ 'home.programmes_eyebrow' | t }}</p>
+        <h2 id="programmes-heading">{{ 'home.programmes_heading' | t }}</h2>
       </div>
-      <a class="link-arrow" href="{{ '/schedule/' | relative_url }}">Full schedule {% include icon.html name="arrow-right" %}</a>
+      <a class="link-arrow" href="{{ '/schedule/' | relative_url }}">{{ 'home.full_schedule' | t }} {% include icon.html name="arrow-right" %}</a>
     </div>
 
     {% if upcoming_classes.size > 0 %}
@@ -155,7 +155,7 @@ layout: default
         {% endfor %}
       </div>
     {% else %}
-      <div class="empty-state"><p>Our regular programmes are being confirmed. Please check back soon.</p></div>
+      <div class="empty-state"><p>{{ 'home.no_programmes' | t }}</p></div>
     {% endif %}
   </div>
 </section>
@@ -165,10 +165,10 @@ layout: default
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="eyebrow">The people</p>
-        <h2 id="speakers-heading">Who you will learn with</h2>
+        <p class="eyebrow">{{ 'home.speakers_eyebrow' | t }}</p>
+        <h2 id="speakers-heading">{{ 'home.speakers_heading' | t }}</h2>
       </div>
-      <a class="link-arrow" href="{{ '/speakers/' | relative_url }}">All speakers {% include icon.html name="arrow-right" %}</a>
+      <a class="link-arrow" href="{{ '/speakers/' | relative_url }}">{{ 'home.all_speakers' | t }} {% include icon.html name="arrow-right" %}</a>
     </div>
     <div class="people-grid{% if home_speakers.size >= 4 %} people-grid--four{% endif %}">
       {% for speaker in home_speakers limit: 4 %}
@@ -183,10 +183,10 @@ layout: default
   <div class="container">
     <div class="section-head">
       <div>
-        <p class="eyebrow">From the archive</p>
-        <h2 id="archive-heading">Recently gathered</h2>
+        <p class="eyebrow">{{ 'home.archive_eyebrow' | t }}</p>
+        <h2 id="archive-heading">{{ 'home.archive_heading' | t }}</h2>
       </div>
-      <a class="link-arrow" href="{{ '/archive/' | relative_url }}">Open the archive {% include icon.html name="arrow-right" %}</a>
+      <a class="link-arrow" href="{{ '/archive/' | relative_url }}">{{ 'home.open_archive' | t }} {% include icon.html name="arrow-right" %}</a>
     </div>
 
     {% if past_events.size > 0 %}
@@ -194,23 +194,22 @@ layout: default
       {% for event in past_events limit: 3 %}
         <li class="archive-list__item">
           <time class="archive-list__date" datetime="{{ event.date | date: '%Y-%m-%d' }}">
-            <span>{{ event.date | date: "%b" }}</span>
+            <span>{{ event.date | ldate: "month_short" }}</span>
             <strong>{{ event.date | date: "%-d" }}</strong>
             <span>{{ event.date | date: "%Y" }}</span>
           </time>
-          {% assign archive_category = site.data.categories | where: "id", event.category | first %}
           <div class="archive-list__body">
-            <p class="archive-list__kicker">{% if event.lifecycle == "completed" %}Past{% else %}{{ event.lifecycle | capitalize }}{% endif %}{% if event.category %} · {{ archive_category.label | default: event.category }}{% endif %}</p>
+            <p class="archive-list__kicker">{{ event.lifecycle | prepend: "status." | t }}{% if event.category %} · {{ event.category | prepend: "categories." | t }}{% endif %}</p>
             <h3><a href="{{ event.url | relative_url }}">{{ event.title }}</a></h3>
-            {% if event.recording_url %}<p class="archive-list__note">Recording available</p>{% endif %}
+            {% if event.recording_url %}<p class="archive-list__note">{{ 'home.recording_available' | t }}</p>{% endif %}
           </div>
         </li>
       {% endfor %}
     </ol>
     {% else %}
       <div class="empty-state">
-        <p>There are no past gatherings in the archive yet. Events will appear here once they have taken place.</p>
-        <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Browse upcoming events</a>
+        <p>{{ 'home.no_archive' | t }}</p>
+        <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">{{ 'home.browse_upcoming' | t }}</a>
       </div>
     {% endif %}
   </div>
@@ -219,27 +218,27 @@ layout: default
 <section class="section visit-section" aria-labelledby="visit-heading">
   <div class="container visit-section__grid">
     <div>
-      <p class="eyebrow">Visit us</p>
-      <h2 id="visit-heading">Come for a lecture.<br><em>Stay for tea.</em></h2>
-      <p class="visit-section__lede">No membership, no fee, and no need to arrive knowing anyone. Come as you are, sit where you are comfortable, and leave whenever you need to.</p>
-      <a class="btn" href="{{ '/contact/' | relative_url }}">Plan a visit {% include icon.html name="arrow-right" %}</a>
+      <p class="eyebrow">{{ 'home.visit_eyebrow' | t }}</p>
+      <h2 id="visit-heading">{{ 'home.visit_heading' | t }}</h2>
+      <p class="visit-section__lede">{{ 'home.visit_lede' | t }}</p>
+      <a class="btn" href="{{ '/contact/' | relative_url }}">{{ 'home.plan_visit' | t }} {% include icon.html name="arrow-right" %}</a>
     </div>
     <div class="visit-section__details">
       <div>
-        <h3>Where</h3>
+        <h3>{{ 'home.where' | t }}</h3>
         <p>{{ org.venue.name }}<br>{{ org.venue.address }}</p>
-        {% if org.venue.maps_url %}<a class="text-link" href="{{ org.venue.maps_url }}" rel="noopener">Directions {% include icon.html name="external" %}</a>{% endif %}
+        {% if org.venue.maps_url %}<a class="text-link" href="{{ org.venue.maps_url }}" rel="noopener">{{ 'home.directions' | t }} {% include icon.html name="external" %}</a>{% endif %}
       </div>
       <div>
-        <h3>Questions</h3>
+        <h3>{{ 'home.questions' | t }}</h3>
         <p><a href="mailto:{{ org.email }}">{{ org.email }}</a></p>
       </div>
       <div>
-        <h3>What to expect</h3>
+        <h3>{{ 'home.what_to_expect' | t }}</h3>
         <ul class="check-list">
-          <li>{% include icon.html name="check" %} Doors open 30 minutes before a session.</li>
-          <li>{% include icon.html name="check" %} Prayer space and step-free access.</li>
-          <li>{% include icon.html name="check" %} Families welcome; children stay with a guardian.</li>
+          <li>{% include icon.html name="check" %} {{ 'home.check_doors' | t }}</li>
+          <li>{% include icon.html name="check" %} {{ 'home.check_prayer' | t }}</li>
+          <li>{% include icon.html name="check" %} {{ 'home.check_families' | t }}</li>
         </ul>
       </div>
     </div>

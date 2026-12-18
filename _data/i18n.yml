@@ -1,0 +1,491 @@
+id:
+  weekdays: [Senin, Selasa, Rabu, Kamis, Jumat, Sabtu, Minggu]
+  date_names:
+    days: [Minggu, Senin, Selasa, Rabu, Kamis, Jumat, Sabtu]
+    days_short: [Min, Sen, Sel, Rab, Kam, Jum, Sab]
+    months: [Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember]
+    months_short: [Jan, Feb, Mar, Apr, Mei, Jun, Jul, Agu, Sep, Okt, Nov, Des]
+  nav:
+    primary: Navigasi utama
+    menu: Menu
+    close: Tutup
+    events: Acara
+    schedule: Jadwal
+    series: Seri
+    speakers: Pemateri
+    about: Tentang
+    contact: Kontak
+  skip: Lewati ke konten
+  feed:
+    events: Acara
+  demo:
+    banner: "Situs pratinjau — acara, pemateri, dan tempat demo bersifat fiktif."
+    banner_link: Apa maksudnya
+    footer: Konten demo — ganti sebelum publikasi.
+    event: Acara demonstrasi. Semua detail bersifat fiktif dan harus diganti sebelum publikasi.
+    speaker: Profil demo fiktif. Ganti dengan biografi dan tautan yang terverifikasi sebelum publikasi.
+    series: Seri demo fiktif. Ganti deskripsi dan sesi dengan konten nyata sebelum publikasi.
+  common:
+    online: Online
+    teacher: Pengajar
+    portrait_of: Potret
+  status:
+    upcoming: Akan datang
+    ongoing: Sedang berlangsung
+    completed: Sudah berlangsung
+    postponed: Ditunda
+    cancelled: Dibatalkan
+  categories:
+    lecture: Kajian
+    seminar: Seminar
+    conference: Konferensi
+    workshop: Lokakarya
+    class: Kelas &amp; halaqah
+    gathering: Pertemuan
+  formats:
+    in_person: Tatap muka
+    online: Online
+    hybrid: Hibrida
+  footer:
+    cta_eyebrow: Datang dan duduk bersama kami
+    cta_title: "Ada tempat<br>yang menantimu."
+    cta_schedule: Lihat jadwal
+    cta_write: Kirim pesan
+    explore: Jelajahi
+    programmes: Program
+    archive: Arsip
+    weekly_schedule: Jadwal mingguan
+    series: Seri
+    speakers: Pemateri
+    feed: Feed acara
+    contact: Kontak
+    rights: Hak cipta dilindungi.
+    built: Dibangun dengan Jekyll
+  event_status:
+    postponed_title: Ditunda.
+    postponed_body: Tanggal semula tidak lagi berlaku. Tanggal baru akan diumumkan setelah dikonfirmasi.
+    cancelled_title: Dibatalkan.
+    cancelled_body: Acara ini tidak akan berlangsung, dan pendaftaran ditutup.
+    ongoing_title: Sedang berlangsung.
+    ongoing_body: Acara ini sedang berlangsung saat ini.
+    completed_prefix: Acara ini sudah berlangsung.
+    recording_link: Tonton rekaman
+    archive_link: Jelajahi arsip
+    archive_suffix: untuk acara yang telah lalu.
+    invalid_title: Detail sedang dikonfirmasi.
+    invalid_body: Tanggal atau waktu acara ini belum valid. Silakan periksa kembali.
+  events_filter:
+    search_label: Cari acara
+    search_placeholder: Cari judul, pemateri, atau tempat
+    category_label: Saring berdasarkan kategori
+    all: Semua
+    format: Format
+    all_formats: Semua format
+    reset: Atur ulang
+    view_label: Tampilan acara
+    upcoming: Akan datang
+    past: Lalu
+    no_js: Pencarian dan filter membutuhkan JavaScript. Semua acara yang akan datang dan sudah lewat tercantum di bawah.
+    no_match: Tidak ada acara yang cocok
+    showing_one: "Menampilkan {count} acara"
+    showing_other: "Menampilkan {count} acara"
+  layout_events:
+    eyebrow: Program
+    title: Acara &amp; pertemuan
+    lede: Kajian, seminar, halaqah, dan pertemuan komunitas. Telusuri acara yang akan datang, atau lihat kembali acara yang telah berlangsung.
+    upcoming: Akan datang
+    past_cancelled: Lalu &amp; dibatalkan
+    count_one: acara
+    count_other: acara
+    no_upcoming: Tidak ada acara yang dijadwalkan saat ini. Tanggal baru ditambahkan begitu dikonfirmasi.
+    no_past: Belum ada acara lalu di arsip.
+    filter_empty_upcoming: Tidak ada acara mendatang yang cocok dengan filter tersebut.
+    filter_empty_past: Tidak ada acara lalu yang cocok dengan filter tersebut.
+    reset_filters: Atur ulang filter
+  archive:
+    eyebrow: Yang telah berlangsung
+    title: Arsip
+    lede: Acara yang telah lalu, tanggal yang dibatalkan, dan rekaman bila tersedia.
+    sr_only: Acara yang diarsipkan
+    in_archive: di arsip
+    recording_one: rekaman
+    recording_other: rekaman
+    empty: Arsip masih kosong. Acara yang telah lalu dan rekaman akan muncul di sini setelah berlangsung.
+    browse_upcoming: Lihat acara mendatang
+  schedule:
+    eyebrow: Ritme mingguan
+    title: Jadwal rutin
+    lede_prefix: "Kelas, halaqah, dan program kajian yang berlangsung rutin. Acara sekali waktu ada di "
+    events_link: kalender acara
+    lede_suffix: "."
+    note_heading: Cara membaca halaman ini
+    note_prefix: "Setiap program berlangsung pada waktu dan zona waktu yang tercantum. Pembatalan sementara tercantum bersama kelasnya. Kelas rutin berbeda dari acara sekali waktu: periksa "
+    note_link: kalender acara
+    note_suffix: " untuk tanggal khusus."
+    callout_eyebrow: Juga ada
+    callout_title: Acara sekali waktu
+    callout_body: Seminar, konferensi, kajian tamu, dan pertemuan komunitas diterbitkan terpisah agar detailnya tetap akurat.
+    open_calendar: Buka kalender acara
+    no_class_prefix: Tidak ada kelas
+  series_index:
+    eyebrow: Rangkaian panjang
+    title: Seri
+    lede: "Program multi-bagian untuk belajar lebih dalam: seri kajian, jalur studi, dan intensif musiman."
+    sr_only: Semua seri
+    empty: Belum ada seri yang diterbitkan. Program baru akan muncul di sini.
+  series:
+    back: Semua seri
+    eyebrow_prefix: "Seri · "
+    sessions_one: sesi
+    sessions_other: sesi
+    next_session: Sesi berikutnya
+    upcoming_eyebrow: Segera hadir
+    upcoming_heading: Sesi mendatang
+    past_eyebrow: Sudah berlangsung
+    past_heading: Sesi lalu
+    explore: Jelajahi seri
+    upcoming_suffix: akan datang
+  speaker:
+    back: Semua pemateri
+    official: Situs resmi
+    appearances: Penampilan
+    upcoming: Akan datang
+    past: Lalu
+    no_upcoming: Belum ada penampilan mendatang yang tercantum.
+    next_prefix: "Berikutnya:"
+    next_none: Belum ada penampilan mendatang yang tercantum.
+  speakers_page:
+    eyebrow: Orang-orangnya
+    title: Pemateri &amp; pengajar
+    lede: Para pengajar, tuan rumah, dan kawan belajar yang memimpin kajian, halaqah, dan intensif kami.
+    sr_only: Semua pemateri
+    empty: Profil pemateri sedang disiapkan. Silakan periksa kembali nanti.
+    note_eyebrow: Catatan tentang profil
+    note_title: Hanya informasi terverifikasi
+    note_body: Kami hanya menerbitkan profil pemateri setelah orang tersebut setuju dan detailnya telah diperiksa. Kami tidak menyimpulkan kredensial, afiliasi, atau identitas dari sebuah nama.
+  home:
+    featured: Acara unggulan
+    event_details: Detail acara
+    all_events: Semua acara
+    when: Kapan
+    where: Di mana
+    with: Bersama
+    online: Online
+    live_session: Sesi langsung
+    view_poster: Lihat poster
+    next_gathering: Pertemuan berikutnya
+    fallback_title_1: "Berkumpul."
+    fallback_title_2: "Belajar. Bawa pulang."
+    fallback_weekly: Lihat ritme mingguan
+    fallback_browse: Telusuri acara
+    empty_dates: Tanggal baru sedang disiapkan.
+    ask_next: Tanyakan apa yang berikutnya
+    next_up: Berikutnya
+    upcoming_eyebrow: Di kalender
+    upcoming_heading: Pertemuan mendatang
+    browse_all: Lihat semua acara
+    no_upcoming: Belum ada pertemuan yang dijadwalkan saat ini. Tanggal baru ditambahkan begitu dikonfirmasi.
+    see_weekly: Lihat program mingguan
+    programmes_eyebrow: Setiap pekan
+    programmes_heading: Ritme mingguan
+    full_schedule: Jadwal lengkap
+    no_programmes: Program rutin kami sedang dikonfirmasi. Silakan periksa kembali nanti.
+    speakers_eyebrow: Orang-orangnya
+    speakers_heading: Dengan siapa Anda akan belajar
+    all_speakers: Semua pemateri
+    archive_eyebrow: Dari arsip
+    archive_heading: Baru-baru ini berlangsung
+    open_archive: Buka arsip
+    recording_available: Rekaman tersedia
+    no_archive: Belum ada acara yang berlangsung di arsip. Acara akan muncul di sini setelah berlangsung.
+    browse_upcoming: Lihat acara mendatang
+    visit_eyebrow: Kunjungi kami
+    visit_heading: "Datang untuk kajian.<br><em>Singgah untuk teh.</em>"
+    visit_lede: Tanpa keanggotaan, tanpa biaya, dan tanpa perlu mengenal siapa pun terlebih dahulu. Datang apa adanya, duduk di tempat yang nyaman, dan pulang kapan pun Anda perlu.
+    plan_visit: Rencanakan kunjungan
+    where: Di mana
+    questions: Pertanyaan
+    what_to_expect: Yang dapat diharapkan
+    check_doors: Pintu dibuka 30 menit sebelum sesi.
+    check_prayer: Ruang salat dan akses tanpa tangga.
+    check_families: Keluarga dipersilakan; anak tetap bersama pendamping.
+    directions: Petunjuk arah
+  event_page:
+    back: Semua acara
+    register: Daftar
+    free: Gratis · Tidak perlu mendaftar
+    watch_recording: Tonton rekaman
+    ask_question: Ajukan pertanyaan
+    join_livestream: Ikuti siaran langsung
+    directions: Petunjuk arah
+    agenda_eyebrow: Alur sesi
+    agenda_heading: Agenda
+    speakers_eyebrow: Bersama
+    speakers_heading: Pemateri
+    series_eyebrow: Bagian dari seri
+    series_heading: Lanjutkan rangkaian
+    details: Detail
+    date: Tanggal
+    original_date: Tanggal semula
+    time: Waktu
+    original_time: Waktu semula
+    format: Format
+    venue: Tempat
+    hybrid_event: Acara hibrida
+    registration: Pendaftaran
+    closed: Ditutup
+    recording: Rekaman
+    watch: Tonton
+    tags_label: Tag
+    related_eyebrow: Lainnya dalam seri ini
+    related_heading: Pertemuan terkait
+    all_sessions: Semua sesi
+    poster_unavailable: Poster tidak tersedia untuk
+  event_card:
+    tba: Tanggal baru akan diumumkan
+
+en:
+  weekdays: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday]
+  date_names:
+    days: [Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday]
+    days_short: [Sun, Mon, Tue, Wed, Thu, Fri, Sat]
+    months: [January, February, March, April, May, June, July, August, September, October, November, December]
+    months_short: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+  nav:
+    primary: Primary
+    menu: Menu
+    close: Close
+    events: Events
+    schedule: Schedule
+    series: Series
+    speakers: Speakers
+    about: About
+    contact: Contact
+  skip: Skip to content
+  feed:
+    events: Events
+  demo:
+    banner: "Preview site — demo events, speakers, and venue are fictional."
+    banner_link: What this means
+    footer: Demo content — replace before publishing.
+    event: Demonstration event. All details are fictional and should be replaced before publishing.
+    speaker: Fictional demo profile. Replace with verified biography and links before publishing.
+    series: Fictional demo series. Replace the description and sessions with real content before publishing.
+  common:
+    online: Online
+    teacher: Teacher
+    portrait_of: Portrait of
+  status:
+    upcoming: Upcoming
+    ongoing: Ongoing
+    completed: Completed
+    postponed: Postponed
+    cancelled: Cancelled
+  categories:
+    lecture: Lecture
+    seminar: Seminar
+    conference: Conference
+    workshop: Workshop
+    class: Class &amp; circle
+    gathering: Gathering
+  formats:
+    in_person: In person
+    online: Online
+    hybrid: Hybrid
+  footer:
+    cta_eyebrow: Come and sit with us
+    cta_title: "There is a seat<br>waiting for you."
+    cta_schedule: See what is on
+    cta_write: Write to us
+    explore: Explore
+    programmes: Programmes
+    archive: Archive
+    weekly_schedule: Weekly schedule
+    series: Series
+    speakers: Speakers
+    feed: Events feed
+    contact: Contact
+    rights: All rights reserved.
+    built: Built with Jekyll
+  event_status:
+    postponed_title: Postponed.
+    postponed_body: The original date is no longer valid. A new date will be announced when it is confirmed.
+    cancelled_title: Cancelled.
+    cancelled_body: This gathering will not take place, and registration is closed.
+    ongoing_title: Happening now.
+    ongoing_body: This gathering is currently under way.
+    completed_prefix: This gathering has taken place.
+    recording_link: Watch the recording
+    archive_link: Browse the archive
+    archive_suffix: for past gatherings.
+    invalid_title: Details being confirmed.
+    invalid_body: The date or time for this gathering is not yet valid. Please check back.
+  events_filter:
+    search_label: Search events
+    search_placeholder: Search title, speaker, or venue
+    category_label: Filter by category
+    all: All
+    format: Format
+    all_formats: All formats
+    reset: Reset
+    view_label: Event view
+    upcoming: Upcoming
+    past: Past
+    no_js: Search and filters need JavaScript. All upcoming and past events are listed below.
+    no_match: No events match
+    showing_one: "Showing {count} event"
+    showing_other: "Showing {count} events"
+  layout_events:
+    eyebrow: The programme
+    title: Events &amp; gatherings
+    lede: Lectures, seminars, circles, and community gatherings. Browse what is coming up, or look back at where we have been.
+    upcoming: Upcoming
+    past_cancelled: Past &amp; cancelled
+    count_one: event
+    count_other: events
+    no_upcoming: No events are scheduled right now. New dates are added as soon as they are confirmed.
+    no_past: There are no past events in the archive yet.
+    filter_empty_upcoming: No upcoming events match those filters.
+    filter_empty_past: No past events match those filters.
+    reset_filters: Reset filters
+  archive:
+    eyebrow: Where we have been
+    title: Archive
+    lede: Past gatherings, cancelled dates, and recordings where they are available.
+    sr_only: Archived events
+    in_archive: in the archive
+    recording_one: recording
+    recording_other: recordings
+    empty: The archive is empty for now. Past events and recordings will appear here after they take place.
+    browse_upcoming: Browse upcoming events
+  schedule:
+    eyebrow: The weekly rhythm
+    title: Recurring schedule
+    lede_prefix: "Classes, circles, and study programmes that meet regularly. One-off events live in the "
+    events_link: events calendar
+    lede_suffix: "."
+    note_heading: How to read this page
+    note_prefix: "Each programme meets at the time and in the timezone shown. Temporary cancellations are listed with the class. A recurring class is not the same as a one-off event: check the "
+    note_link: events calendar
+    note_suffix: " for special dates."
+    callout_eyebrow: Also on
+    callout_title: One-off events
+    callout_body: Seminars, conferences, guest lectures, and community gatherings are published separately so their details stay precise.
+    open_calendar: Open the events calendar
+    no_class_prefix: No class
+  series_index:
+    eyebrow: Longer threads
+    title: Series
+    lede: "Multi-part programmes for going deeper: lecture series, study tracks, and seasonal intensives."
+    sr_only: All series
+    empty: There are no series published yet. New programmes will appear here.
+  series:
+    back: All series
+    eyebrow_prefix: "Series · "
+    sessions_one: session
+    sessions_other: sessions
+    next_session: Next session
+    upcoming_eyebrow: Still to come
+    upcoming_heading: Upcoming sessions
+    past_eyebrow: Already gathered
+    past_heading: Past sessions
+    explore: Explore the series
+    upcoming_suffix: upcoming
+  speaker:
+    back: All speakers
+    official: Official website
+    appearances: Appearances
+    upcoming: Upcoming
+    past: Past
+    no_upcoming: No upcoming appearances are listed.
+    next_prefix: "Next:"
+    next_none: No upcoming appearances listed.
+  speakers_page:
+    eyebrow: The people
+    title: Speakers &amp; teachers
+    lede: The teachers, hosts, and study companions who lead our lectures, circles, and intensives.
+    sr_only: All speakers
+    empty: Speaker profiles are being prepared. Please check back soon.
+    note_eyebrow: A note on profiles
+    note_title: Verified information only
+    note_body: We publish a speaker profile only when the person has agreed to it and the details have been checked. We do not infer credentials, affiliations, or identities from a name.
+  home:
+    featured: Featured gathering
+    event_details: Event details
+    all_events: All events
+    when: When
+    where: Where
+    with: With
+    online: Online
+    live_session: Live session
+    view_poster: View poster
+    next_gathering: Next gathering
+    fallback_title_1: "Gather."
+    fallback_title_2: "Learn. Carry it home."
+    fallback_weekly: See the weekly rhythm
+    fallback_browse: Browse events
+    empty_dates: New dates are being prepared.
+    ask_next: Ask what is next
+    next_up: Next up
+    upcoming_eyebrow: On the calendar
+    upcoming_heading: Upcoming gatherings
+    browse_all: Browse all events
+    no_upcoming: No gatherings are scheduled right now. New dates are added here as soon as they are confirmed.
+    see_weekly: See weekly programmes
+    programmes_eyebrow: Every week
+    programmes_heading: The weekly rhythm
+    full_schedule: Full schedule
+    no_programmes: Our regular programmes are being confirmed. Please check back soon.
+    speakers_eyebrow: The people
+    speakers_heading: Who you will learn with
+    all_speakers: All speakers
+    archive_eyebrow: From the archive
+    archive_heading: Recently gathered
+    open_archive: Open the archive
+    recording_available: Recording available
+    no_archive: There are no past gatherings in the archive yet. Events will appear here once they have taken place.
+    browse_upcoming: Browse upcoming events
+    visit_eyebrow: Visit us
+    visit_heading: "Come for a lecture.<br><em>Stay for tea.</em>"
+    visit_lede: No membership, no fee, and no need to arrive knowing anyone. Come as you are, sit where you are comfortable, and leave whenever you need to.
+    plan_visit: Plan a visit
+    where: Where
+    questions: Questions
+    what_to_expect: What to expect
+    check_doors: Doors open 30 minutes before a session.
+    check_prayer: Prayer space and step-free access.
+    check_families: Families welcome; children stay with a guardian.
+    directions: Directions
+  event_page:
+    back: All events
+    register: Register
+    free: Free to attend · No registration needed
+    watch_recording: Watch the recording
+    ask_question: Ask a question
+    join_livestream: Join livestream
+    directions: Directions
+    agenda_eyebrow: The shape of the session
+    agenda_heading: Agenda
+    speakers_eyebrow: With
+    speakers_heading: Speakers
+    series_eyebrow: Part of a series
+    series_heading: Continue the thread
+    details: Details
+    date: Date
+    original_date: Original date
+    time: Time
+    original_time: Original time
+    format: Format
+    venue: Venue
+    hybrid_event: Hybrid event
+    registration: Registration
+    closed: Closed
+    recording: Recording
+    watch: Watch
+    tags_label: Tags
+    related_eyebrow: More in this series
+    related_heading: Related gatherings
+    all_sessions: All sessions
+    poster_unavailable: No poster available for
+  event_card:
+    tba: New date to be announced

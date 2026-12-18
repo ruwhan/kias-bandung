@@ -1,8 +1,6 @@
 {% assign event = include.event %}
-{% assign category = site.data.categories | where: "id", event.category | first %}
-{% assign format = site.data.formats | where: "id", event.format | first %}
-{% assign venue = event.venue.name | default: "Online" %}
-{% if event.format == "online" %}{% assign venue = "Online" %}{% endif %}
+{% assign venue = event.venue.name | default: "" %}
+{% if event.format == "online" or venue == "" %}{% assign venue = "common.online" | t %}{% endif %}
 
 {% capture speaker_names %}
   {% for speaker_id in event.speakers %}
@@ -27,23 +25,23 @@
     {% include event-poster.html event=event %}
     {% if event.lifecycle == "postponed" or event.lifecycle == "cancelled" or event.lifecycle == "ongoing" %}
       <span class="event-card__status event-card__status--{{ event.lifecycle }}">
-        {% if event.lifecycle == "ongoing" %}Happening now{% else %}{{ event.lifecycle | capitalize }}{% endif %}
+        {{ event.lifecycle | prepend: "status." | t }}
       </span>
     {% endif %}
   </a>
   <div class="event-card__body">
     <p class="event-card__kicker">
-      <span>{{ category.label | default: event.category }}</span>
+      <span>{{ event.category | prepend: "categories." | t }}</span>
       <span class="event-card__format">
-        {% if event.format == "online" %}{% include icon.html name="video" %} Online{% else %}{{ format.label | default: event.format }}{% endif %}
+        {% if event.format == "online" %}{% include icon.html name="video" %} {{ 'common.online' | t }}{% else %}{{ event.format | prepend: "formats." | t }}{% endif %}
       </span>
     </p>
     <h3 class="event-card__title"><a href="{{ event.url | relative_url }}">{{ event.title }}</a></h3>
     <p class="event-card__meta">
       {% if event.lifecycle == "postponed" %}
-        <span>New date to be announced</span>
+        <span>{{ 'event_card.tba' | t }}</span>
       {% else %}
-        <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | date: "%a, %-d %b %Y" }}</time>
+        <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | ldate: "day_short" }}</time>
         <span aria-hidden="true">·</span>
         <span>{{ event.start_time }}{% if event.end_time %}–{{ event.end_time }}{% endif %}</span>
       {% endif %}

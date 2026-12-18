@@ -1,10 +1,10 @@
 ---
 ref: youth-circle
-title: Youth Circle
+title: Lingkar Pemuda
 teacher: ibrahim-salim
 description: >-
-  A space for teenagers to ask honest questions, build friendships, and learn
-  the foundations of the faith without pressure.
+  Ruang bagi remaja untuk bertanya dengan jujur, membangun pertemanan, dan
+  mempelajari dasar-dasar keimanan tanpa tekanan.
 day: Friday
 day_order: 5
 start_time: "16:30"
@@ -14,13 +14,13 @@ format: in_person
 venue:
   name: Al-Amanah Hall
   address: 12 Garden Walk, Jakarta
-recurrence: Every other Friday
+recurrence: Setiap Jumat bergantian
 start_date: 2026-09-11
 end_date:
 exceptions:
   - date: 2026-12-25
-    note: No circle on this date.
+    note: Tidak ada lingkaran pada tanggal ini.
 demo: true
 ---
 
-The circle meets fortnightly during term time. Sessions mix a short input with discussion and something to eat. Parents are welcome to stay for the first visit.
+Lingkaran ini bertemu dua pekan sekali selama masa sekolah. Sesi memadukan input singkat dengan diskusi dan sedikit makanan. Orang tua dipersilakan tinggal pada kunjungan pertama.

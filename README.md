@@ -18,6 +18,14 @@ bundle exec jekyll serve
 Open <http://localhost:4000>. Most changes reload automatically; restart after
 editing `_config.yml` or files in `_plugins/`.
 
+## Languages (i18n)
+
+The site defaults to Bahasa Indonesia (`lang: id` in `_config.yml`). Interface
+strings and date names live in `_data/i18n.yml` for both `id` and `en`. Templates
+use the `t` and `ldate` Liquid filters from `_plugins/i18n.rb`; set `lang: en` in
+`_config.yml` to switch the interface and dates to English. Content files remain
+in the language they are authored in.
+
 ## Content model
 
 | Path | Purpose |

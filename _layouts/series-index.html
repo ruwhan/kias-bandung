@@ -4,14 +4,14 @@ layout: default
 
 <header class="page-hero">
   <div class="container page-hero__inner">
-    <p class="eyebrow">Longer threads</p>
-    <h1>Series</h1>
-    <p class="page-hero__lede">Multi-part programmes for going deeper: lecture series, study tracks, and seasonal intensives.</p>
+    <p class="eyebrow">{{ 'series_index.eyebrow' | t }}</p>
+    <h1>{{ 'series_index.title' | t }}</h1>
+    <p class="page-hero__lede">{{ 'series_index.lede' | t }}</p>
   </div>
 </header>
 
 <div class="container page-body page-body--wide">
-  <h2 class="sr-only">All series</h2>
+  <h2 class="sr-only">{{ 'series_index.sr_only' | t }}</h2>
   {% if site.series.size > 0 %}
     <div class="series-grid">
       {% for series in site.series %}
@@ -19,6 +19,6 @@ layout: default
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><p>There are no series published yet. New programmes will appear here.</p></div>
+    <div class="empty-state"><p>{{ 'series_index.empty' | t }}</p></div>
   {% endif %}
 </div>

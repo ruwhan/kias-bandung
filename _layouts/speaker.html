@@ -11,24 +11,26 @@ layout: default
 {% assign speaker_events = speaker_events | sort: "sort_key" %}
 {% assign upcoming = speaker_events | where: "is_active", true %}
 {% assign past = speaker_events | where: "is_past", true | reverse %}
+{% assign role_label = page.role | default: "" %}
+{% if role_label == "" or role_label == "Teacher" %}{% assign role_label = "common.teacher" | t %}{% endif %}
 
 <article class="profile-page">
   <header class="profile-hero">
     <div class="container">
-      <a class="back-link" href="{{ '/speakers/' | relative_url }}">&larr; All speakers</a>
+      <a class="back-link" href="{{ '/speakers/' | relative_url }}">&larr; {{ 'speaker.back' | t }}</a>
       <div class="profile-hero__inner">
         {% if page.portrait %}
           <div class="profile-hero__avatar profile-hero__avatar--photo">
-            <img src="{{ page.portrait | relative_url }}" alt="Portrait of {{ page.title | escape }}" width="480" height="480" decoding="async">
+            <img src="{{ page.portrait | relative_url }}" alt="{{ 'common.portrait_of' | t }} {{ page.title | escape }}" width="480" height="480" decoding="async">
           </div>
         {% else %}
           <div class="profile-hero__avatar" aria-hidden="true">{{ page.initials | default: "M" }}</div>
         {% endif %}
         <div>
-          <p class="eyebrow">{{ page.role | default: "Teacher" }}</p>
+          <p class="eyebrow">{{ role_label }}</p>
           <h1>{{ page.title }}</h1>
           {% if page.focus %}<p class="profile-hero__focus">{{ page.focus }}</p>{% endif %}
-          {% if page.website %}<a class="text-link" href="{{ page.website }}" rel="noopener">Official website {% include icon.html name="external" %}</a>{% endif %}
+          {% if page.website %}<a class="text-link" href="{{ page.website }}" rel="noopener">{{ 'speaker.official' | t }} {% include icon.html name="external" %}</a>{% endif %}
         </div>
       </div>
     </div>
@@ -39,33 +41,33 @@ layout: default
       {% if page.bio %}<p class="profile-page__bio">{{ page.bio }}</p>{% endif %}
       <div class="prose">{{ content }}</div>
       {% if page.demo %}
-        <p class="demo-note">Fictional demo profile. Replace with verified biography and links before publishing.</p>
+        <p class="demo-note">{{ 'demo.speaker' | t }}</p>
       {% endif %}
     </div>
 
     <aside class="profile-page__aside">
-      <h2>Appearances</h2>
+      <h2>{{ 'speaker.appearances' | t }}</h2>
       {% if upcoming.size > 0 %}
-        <p class="eyebrow">Upcoming</p>
+        <p class="eyebrow">{{ 'speaker.upcoming' | t }}</p>
         <ul class="appearance-list">
           {% for event in upcoming %}
             <li>
-              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | date: "%-d %b %Y" }}</time>
+              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | ldate: "date_short" }}</time>
               <a href="{{ event.url | relative_url }}">{{ event.title }}</a>
               <span>{{ event.start_time }}{% if event.end_time %}–{{ event.end_time }}{% endif %}</span>
             </li>
           {% endfor %}
         </ul>
       {% else %}
-        <p class="muted">No upcoming appearances are listed.</p>
+        <p class="muted">{{ 'speaker.no_upcoming' | t }}</p>
       {% endif %}
 
       {% if past.size > 0 %}
-        <p class="eyebrow profile-page__past-label">Past</p>
+        <p class="eyebrow profile-page__past-label">{{ 'speaker.past' | t }}</p>
         <ul class="appearance-list appearance-list--past">
           {% for event in past limit: 4 %}
             <li>
-              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | date: "%-d %b %Y" }}</time>
+              <time datetime="{{ event.date | date: '%Y-%m-%d' }}">{{ event.date | ldate: "date_short" }}</time>
               <a href="{{ event.url | relative_url }}">{{ event.title }}</a>
             </li>
           {% endfor %}

@@ -14,13 +14,14 @@
       </span>
     </a>
 
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-nav-toggle>
-      <span class="nav-toggle__label">Menu</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+      data-nav-toggle data-label-open="{{ 'nav.menu' | t }}" data-label-close="{{ 'nav.close' | t }}">
+      <span class="nav-toggle__label">{{ 'nav.menu' | t }}</span>
       {% include icon.html name="menu" class="nav-toggle__open" %}
       {% include icon.html name="close" class="nav-toggle__close" %}
     </button>
 
-    <nav id="primary-nav" class="site-nav" aria-label="Primary" data-nav>
+    <nav id="primary-nav" class="site-nav" aria-label="{{ 'nav.primary' | t }}" data-nav>
       <ul class="site-nav__list">
         {% for item in site.data.navigation %}
           {% assign is_current = false %}
@@ -30,11 +31,11 @@
             {% assign is_current = true %}
           {% endif %}
           <li>
-            <a href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+            <a href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>{{ item.key | prepend: "nav." | t }}</a>
           </li>
         {% endfor %}
         <li class="site-nav__cta">
-          <a class="btn btn--small btn--outline" href="{{ '/contact/' | relative_url }}">Contact</a>
+          <a class="btn btn--small btn--outline" href="{{ '/contact/' | relative_url }}">{{ 'nav.contact' | t }}</a>
         </li>
       </ul>
     </nav>

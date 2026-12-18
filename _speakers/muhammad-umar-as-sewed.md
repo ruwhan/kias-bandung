@@ -4,16 +4,17 @@ title: "Al Ustadz Muhammad bin Umar As Sewed"
 role: Teacher
 initials: MS
 bio: >-
-  Abu Ibrahim Muhammad bin Umar bin Ahmad As Sewed is a teacher and the
-  founder-pengasuh of Pondok Pesantren Dhiya'us Sunnah in Cirebon, West Java.
-  He made mulazamah with Sheikh Muhammad bin Shalih Al-Utsaimin in Unaizah,
-  Saudi Arabia (1990–1993), and teaches aqidah, manhaj, tafsir, and sirah.
+  Abu Ibrahim Muhammad bin Umar bin Ahmad As Sewed adalah pengajar dan
+  pendiri-pengasuh Pondok Pesantren Dhiya'us Sunnah di Cirebon, Jawa Barat.
+  Ia menempuh mulazamah dengan Syekh Muhammad bin Shalih Al-Utsaimin di
+  Unaizah, Arab Saudi (1990–1993), dan fokus pada aqidah, manhaj, tafsir,
+  dan sirah.
 website: https://www.youtube.com/@MuhammadbinUmarAsSewedOfficial
 demo: false
 ---
 
-Abu Ibrahim Muhammad bin Umar bin Ahmad As Sewed (hafizhahullah) is the founder and pengasuh of Pondok Pesantren Dhiya'us Sunnah and Ma'had Dhiya'us Sunnah in Cirebon, West Java. He made mulazamah with Sheikh Muhammad bin Shalih Al-Utsaimin (rahimahullah) in Unaizah, Qassim, Saudi Arabia, from 1990 to 1993.
+Abu Ibrahim Muhammad bin Umar bin Ahmad As Sewed (hafizhahullah) adalah pendiri dan pengasuh Pondok Pesantren Dhiya'us Sunnah dan Ma'had Dhiya'us Sunnah di Cirebon, Jawa Barat. Ia menempuh mulazamah dengan Syekh Muhammad bin Shalih Al-Utsaimin (rahimahullah) di Unaizah, Qasim, Arab Saudi, dari tahun 1990 hingga 1993.
 
-His lectures and khutbah are published through the pesantren's official channels and Radio Indah Siar. He is listed as the speaker for Sesi 4, "Ketika Persaudaraan Melahirkan Amal Jariyah", at Kajian Islam Ilmiah Priangan on 26 December 2026.
+Kajian dan khutbahnya diterbitkan melalui kanal resmi pesantren dan Radio Indah Siar. Ia tercantum sebagai pemateri Sesi 4, "Ketika Persaudaraan Melahirkan Amal Jariyah", di Kajian Islam Ilmiah Priangan pada 26 Desember 2026.
 
-Official channels: [YouTube](https://www.youtube.com/@MuhammadbinUmarAsSewedOfficial) · [Instagram](https://www.instagram.com/muhammadbinumarassewed/) · [Pondok Pesantren Dhiya'us Sunnah](https://ponpesdhiyaussunnah.com/)
+Kanal resmi: [YouTube](https://www.youtube.com/@MuhammadbinUmarAsSewedOfficial) · [Instagram](https://www.instagram.com/muhammadbinumarassewed/) · [Pondok Pesantren Dhiya'us Sunnah](https://ponpesdhiyaussunnah.com/)

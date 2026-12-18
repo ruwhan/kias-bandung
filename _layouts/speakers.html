@@ -4,14 +4,14 @@ layout: default
 
 <header class="page-hero">
   <div class="container page-hero__inner">
-    <p class="eyebrow">The people</p>
-    <h1>Speakers &amp; teachers</h1>
-    <p class="page-hero__lede">The teachers, hosts, and study companions who lead our lectures, circles, and intensives.</p>
+    <p class="eyebrow">{{ 'speakers_page.eyebrow' | t }}</p>
+    <h1>{{ 'speakers_page.title' | t }}</h1>
+    <p class="page-hero__lede">{{ 'speakers_page.lede' | t }}</p>
   </div>
 </header>
 
 <div class="container page-body page-body--wide">
-  <h2 class="sr-only">All speakers</h2>
+  <h2 class="sr-only">{{ 'speakers_page.sr_only' | t }}</h2>
   {% assign listed_speakers = site.speakers | where_exp: "speaker", "speaker.demo != true" %}
   {% if listed_speakers.size > 0 %}
     <div class="people-grid people-grid--wide">
@@ -20,12 +20,12 @@ layout: default
       {% endfor %}
     </div>
   {% else %}
-    <div class="empty-state"><p>Speaker profiles are being prepared. Please check back soon.</p></div>
+    <div class="empty-state"><p>{{ 'speakers_page.empty' | t }}</p></div>
   {% endif %}
 
   <div class="callout">
-    <p class="eyebrow">A note on profiles</p>
-    <h2>Verified information only</h2>
-    <p>We publish a speaker profile only when the person has agreed to it and the details have been checked. We do not infer credentials, affiliations, or identities from a name.</p>
+    <p class="eyebrow">{{ 'speakers_page.note_eyebrow' | t }}</p>
+    <h2>{{ 'speakers_page.note_title' | t }}</h2>
+    <p>{{ 'speakers_page.note_body' | t }}</p>
   </div>
 </div>

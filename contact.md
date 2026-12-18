@@ -1,45 +1,45 @@
 ---
 layout: page
-title: Contact & visits
-subtitle: Questions, directions, and a warm invitation.
-eyebrow: Get in touch
+title: Kontak & kunjungan
+subtitle: Pertanyaan, petunjuk arah, dan undangan hangat.
+eyebrow: Hubungi kami
 permalink: /contact/
 description: >-
-  Contact Majlis with questions, speaker enquiries, access needs, or to plan a
-  first visit.
+  Hubungi Majlis untuk pertanyaan, penawaran pemateri, kebutuhan akses, atau
+  rencana kunjungan pertama.
 ---
 
-There is no contact form here. A real person reads the inbox, and email is the simplest way to reach us.
+Tidak ada formulir kontak di sini. Orang sungguhan membaca kotak masuk, dan email adalah cara termudah untuk menghubungi kami.
 
-## Write to us
+## Kirim pesan
 
-- **General questions:** [{{ site.data.organization.email }}](mailto:{{ site.data.organization.email }})
-- **Speaker enquiries:** please include the proposed topic, date, and audience in your message.
-- **Access needs:** tell us what would make a gathering easier to attend, and we will do our best.
+- **Pertanyaan umum:** [{{ site.data.organization.email }}](mailto:{{ site.data.organization.email }})
+- **Penawaran pemateri:** sertakan topik, tanggal, dan audiens yang diusulkan dalam pesan Anda.
+- **Kebutuhan akses:** beri tahu kami apa yang akan memudahkan Anda menghadiri pertemuan, dan kami akan berusaha sebaik mungkin.
 
-## Visit us
+## Kunjungi kami
 
 {% assign venue = site.data.organization.venue %}
 **{{ venue.name }}**<br>
 {{ venue.address }}
 
-{% if venue.maps_url %}[Get directions]({{ venue.maps_url }}){% endif %}
+{% if venue.maps_url %}[Dapatkan petunjuk arah]({{ venue.maps_url }}){% endif %}
 
-Doors usually open 30 minutes before a session. If you are coming for the first time, arrive a little early and someone will help you find a seat. Prayer space and step-free access are available.
+Pintu biasanya dibuka 30 menit sebelum sesi. Jika Anda datang pertama kali, tiba sedikit lebih awal dan seseorang akan membantu Anda menemukan tempat duduk. Ruang salat dan akses tanpa tangga tersedia.
 
-## What to expect
+## Yang dapat diharapkan
 
-- Dress comfortably and modestly.
-- Families are welcome; children remain with a guardian.
-- Light refreshments are served after most gatherings.
-- No fee and no membership are required.
+- Berpakaian nyaman dan sopan.
+- Keluarga dipersilakan; anak tetap bersama pendamping.
+- Hidangan ringan disajikan setelah sebagian besar pertemuan.
+- Tidak ada biaya dan tidak perlu keanggotaan.
 
 {% if site.data.organization.social.instagram or site.data.organization.social.youtube or site.data.organization.social.telegram %}
-## Follow along
+## Ikuti kami
 
 {% if site.data.organization.social.instagram %}- [Instagram]({{ site.data.organization.social.instagram }}){% endif %}
 {% if site.data.organization.social.youtube %}- [YouTube]({{ site.data.organization.social.youtube }}){% endif %}
 {% if site.data.organization.social.telegram %}- [Telegram]({{ site.data.organization.social.telegram }}){% endif %}
 {% endif %}
 
-<p class="demo-note">The email address, venue, and location on this page are demo placeholders. Replace them in <code>_data/organization.yml</code> before publishing.</p>
+<p class="demo-note">Alamat email, tempat, dan lokasi di halaman ini adalah placeholder demo. Ganti di <code>_data/organization.yml</code> sebelum publikasi.</p>

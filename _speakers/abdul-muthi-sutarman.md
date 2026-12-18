@@ -4,14 +4,14 @@ title: "Al Ustadz Abdul Mu'thi Sutarman, Lc"
 role: Teacher
 initials: AS
 bio: >-
-  Abdul Mu'thi Sutarman is a teacher and the pengasuh of Pondok Pesantren
-  Anwarus Sunnah in Petanahan, Kebumen, Central Java. His work focuses on
-  tauhid, sunnah, and manhaj, and he is listed as a speaker at Kajian Islam
+  Abdul Mu'thi Sutarman adalah pengajar dan pengasuh Pondok Pesantren
+  Anwarus Sunnah di Petanahan, Kebumen, Jawa Tengah. Fokusnya pada tauhid,
+  sunnah, dan manhaj, dan ia tercantum sebagai pemateri di Kajian Islam
   Ilmiah Priangan.
 website:
 demo: false
 ---
 
-Al Ustadz Abdul Mu'thi Sutarman, Lc (hafizhahullah) is the pengasuh of Pondok Pesantren Anwarus Sunnah in Petanahan, Kebumen, Central Java. His recorded lectures cover tauhid, sunnah, and manhaj, including kitab studies such as Shahih al-Adabul Mufrod as well as thematic kajian.
+Al Ustadz Abdul Mu'thi Sutarman, Lc (hafizhahullah) adalah pengasuh Pondok Pesantren Anwarus Sunnah di Petanahan, Kebumen, Jawa Tengah. Rekaman kajiannya mencakup tauhid, sunnah, dan manhaj, termasuk kajian kitab seperti Shahih al-Adabul Mufrod serta kajian tematik.
 
-He is listed as a speaker at Kajian Islam Ilmiah Priangan on 26 December 2026.
+Ia tercantum sebagai pemateri di Kajian Islam Ilmiah Priangan pada 26 Desember 2026.

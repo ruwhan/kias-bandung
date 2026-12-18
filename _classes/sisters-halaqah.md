@@ -1,10 +1,10 @@
 ---
 ref: sisters-halaqah
-title: Sisters' Halaqah
+title: Halaqah Muslimah
 teacher: maryam-yusuf
 description: >-
-  A weekly circle for sisters: study, reflection, and conversation over tea.
-  Childcare is available.
+  Halaqah mingguan untuk muslimah: kajian, refleksi, dan percakapan sambil
+  minum teh. Penitipan anak tersedia.
 day: Sunday
 day_order: 7
 start_time: "10:00"
@@ -14,13 +14,13 @@ format: in_person
 venue:
   name: The Garden Room
   address: 12 Garden Walk, Jakarta
-recurrence: Every Sunday
+recurrence: Setiap Minggu
 start_date: 2026-09-06
 end_date:
 exceptions:
   - date: 2026-12-27
-    note: No circle during the year-end break.
+    note: Tidak ada halaqah selama libur akhir tahun.
 demo: true
 ---
 
-The circle reads a short text together, then opens into discussion. No preparation is required, and new sisters are always welcome.
+Halaqah membaca teks singkat bersama-sama, lalu terbuka untuk diskusi. Tidak perlu persiapan, dan muslimah baru selalu dipersilakan.

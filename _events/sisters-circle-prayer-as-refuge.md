@@ -1,6 +1,6 @@
 ---
-title: "Sisters' Circle: Prayer as Refuge"
-summary: "A morning of reflection and practical guidance on presence of the heart in prayer."
+title: "Halaqah Muslimah: Salat sebagai Tempat Berlindung"
+summary: "Pagi penuh refleksi dan panduan praktis tentang kehadiran hati dalam salat."
 date: 2026-11-28
 start_time: "10:00"
 end_time: "12:00"
@@ -9,7 +9,7 @@ status: scheduled
 category: class
 format: in_person
 poster: /assets/posters/sisters-circle.png
-poster_alt: "Ivory poster with a deep green arch and the title Prayer as Refuge, Sisters' Circle."
+poster_alt: "Poster gading dengan lengkung hijau tua dan judul Salat sebagai Tempat Berlindung, Halaqah Muslimah."
 venue:
   name: The Garden Room
   address: 12 Garden Walk, Jakarta
@@ -23,18 +23,18 @@ recording_url:
 featured: false
 demo: true
 tags:
-  - sisters
-  - prayer
-  - study circle
+  - muslimah
+  - salat
+  - halaqah
 ---
 
-A space for sisters to study, reflect, and build friendships. This month we are exploring prayer as a place of refuge rather than another task to complete.
+Ruang bagi muslimah untuk belajar, merenung, dan membangun pertemanan. Bulan ini kita menjelajahi salat sebagai tempat berlindung, bukan sekadar tugas lain yang harus diselesaikan.
 
-Together we will look at the words we recite, the rhythm of the prayer, and small habits that help the heart arrive before the first takbir. There will be time for quiet reflection and shared discussion.
+Bersama-sama kita akan melihat kata-kata yang kita baca, ritme salat, dan kebiasaan kecil yang membantu hati hadir sebelum takbir pertama. Akan ada waktu untuk refleksi hening dan diskusi bersama.
 
-## Good to know
+## Perlu diketahui
 
-- Hosted in The Garden Room, with a separate entrance.
-- Childcare is available; please arrive ten minutes early.
-- Tea and light snacks will be served.
-- Suitable for sisters of all ages, including new Muslims.
+- Bertempat di The Garden Room, dengan pintu masuk terpisah.
+- Penitipan anak tersedia; silakan datang sepuluh menit lebih awal.
+- Teh dan camilan ringan disajikan.
+- Cocok untuk muslimah segala usia, termasuk mualaf.

@@ -1,10 +1,10 @@
 ---
 ref: weekly-tafsir
-title: Weekly Tafsir
+title: Tafsir Mingguan
 teacher: ibrahim-salim
 description: >-
-  A slow, verse-by-verse reading of the Qur'an. We read, ask questions, and
-  work out what the passage asks of us.
+  Pembacaan Al-Qur'an ayat demi ayat dengan perlahan. Kita membaca, bertanya,
+  dan menggali apa yang diminta ayat itu dari kita.
 day: Tuesday
 day_order: 2
 start_time: "19:30"
@@ -14,14 +14,14 @@ format: in_person
 venue:
   name: Al-Amanah Hall
   address: 12 Garden Walk, Jakarta
-recurrence: Every Tuesday
+recurrence: Setiap Selasa
 start_date: 2026-09-01
 end_date:
 exceptions:
   - date: 2026-12-29
-    note: Year-end break — no class.
+    note: Libur akhir tahun — tidak ada kelas.
 series: names-of-allah
 demo: true
 ---
 
-Sessions are open to everyone and assume no prior Arabic. Bring a copy of the Qur'an if you have one; spare copies are available in the hall.
+Sesi terbuka untuk semua dan tidak mengandaikan pengetahuan bahasa Arab sebelumnya. Bawa salinan Al-Qur'an jika ada; salinan cadangan tersedia di aula.

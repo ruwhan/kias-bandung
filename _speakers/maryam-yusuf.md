@@ -2,16 +2,16 @@
 ref: maryam-yusuf
 title: Ustadha Maryam Yusuf
 role: Teacher
-focus: Sisters' circles, prayer, and seerah
+focus: Halaqah muslimah, salat, dan seerah
 initials: MY
 bio: >-
-  Maryam teaches the sisters' circle and contributes to the seerah programme.
-  Her work focuses on prayer, character, and the quiet habits that sustain a
-  community over time.
+  Maryam mengajar halaqah muslimah dan berkontribusi pada program seerah.
+  Fokusnya adalah salat, akhlak, dan kebiasaan tenang yang menguatkan komunitas
+  seiring waktu.
 website:
 demo: true
 ---
 
-Maryam's sessions are conversational and practical, with time set aside for reflection. She is particularly interested in how the language of prayer shapes the rest of the day.
+Sesi-sesi Maryam bersifat dialogis dan praktis, dengan waktu khusus untuk refleksi. Ia sangat tertarik pada bagaimana bahasa salat membentuk sisa hari kita.
 
-She is a fictional profile created for this demo site. Replace it with verified information before publishing.
+Ia adalah profil fiktif yang dibuat untuk situs demo ini. Ganti dengan informasi terverifikasi sebelum publikasi.

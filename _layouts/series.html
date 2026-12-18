@@ -9,14 +9,14 @@ layout: default
 <article class="series-page">
   <header class="series-hero">
     <div class="container">
-      <a class="back-link" href="{{ '/series/' | relative_url }}">&larr; All series</a>
+      <a class="back-link" href="{{ '/series/' | relative_url }}">&larr; {{ 'series.back' | t }}</a>
       <div class="series-hero__grid">
         <div>
-          <p class="eyebrow">Series · {{ series_events.size }} session{% if series_events.size != 1 %}s{% endif %}</p>
+          <p class="eyebrow">{{ 'series.eyebrow_prefix' | t }}{{ series_events.size }} {% if series_events.size == 1 %}{{ 'series.sessions_one' | t }}{% else %}{{ 'series.sessions_other' | t }}{% endif %}</p>
           <h1>{{ page.title }}</h1>
           <p class="series-hero__lede">{{ page.description }}</p>
           {% if upcoming.size > 0 %}
-            <a class="btn" href="{{ upcoming.first.url | relative_url }}">Next session {% include icon.html name="arrow-right" %}</a>
+            <a class="btn" href="{{ upcoming.first.url | relative_url }}">{{ 'series.next_session' | t }} {% include icon.html name="arrow-right" %}</a>
           {% endif %}
         </div>
         {% if page.artwork %}
@@ -37,8 +37,8 @@ layout: default
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Still to come</p>
-          <h2 id="series-upcoming-heading">Upcoming sessions</h2>
+          <p class="eyebrow">{{ 'series.upcoming_eyebrow' | t }}</p>
+          <h2 id="series-upcoming-heading">{{ 'series.upcoming_heading' | t }}</h2>
         </div>
       </div>
       <div class="event-grid">
@@ -55,8 +55,8 @@ layout: default
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="eyebrow">Already gathered</p>
-          <h2 id="series-past-heading">Past sessions</h2>
+          <p class="eyebrow">{{ 'series.past_eyebrow' | t }}</p>
+          <h2 id="series-past-heading">{{ 'series.past_heading' | t }}</h2>
         </div>
       </div>
       <div class="event-grid">
@@ -70,7 +70,7 @@ layout: default
 
   {% if page.demo %}
   <div class="container">
-    <p class="demo-note">Fictional demo series. Replace the description and sessions with real content before publishing.</p>
+    <p class="demo-note">{{ 'demo.series' | t }}</p>
   </div>
   {% endif %}
 </article>

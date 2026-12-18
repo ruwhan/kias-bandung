@@ -11,9 +11,9 @@
     decoding="async">
 </div>
 {% else %}
-<div class="poster poster--fallback{% if include.class %} {{ include.class }}{% endif %}" role="img" aria-label="No poster available for {{ event.title | escape }}">
+<div class="poster poster--fallback{% if include.class %} {{ include.class }}{% endif %}" role="img" aria-label="{{ 'event_page.poster_unavailable' | t }} {{ event.title | escape }}">
   <span class="poster__fallback-star" aria-hidden="true">✦</span>
   <span class="poster__fallback-title">{{ event.title }}</span>
-  <span class="poster__fallback-meta">{{ event.date | date: "%d %b %Y" }}</span>
+  <span class="poster__fallback-meta">{{ event.date | ldate: "date_short" }}</span>
 </div>
 {% endif %}

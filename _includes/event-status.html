@@ -2,22 +2,22 @@
 {% case event.lifecycle %}
 {% when "postponed" %}
   <div class="notice notice--postponed" role="status">
-    <p><strong>Postponed.</strong> The original date is no longer valid. A new date will be announced when it is confirmed.</p>
+    <p><strong>{{ 'event_status.postponed_title' | t }}</strong> {{ 'event_status.postponed_body' | t }}</p>
   </div>
 {% when "cancelled" %}
   <div class="notice notice--cancelled" role="status">
-    <p><strong>Cancelled.</strong> This gathering will not take place, and registration is closed.</p>
+    <p><strong>{{ 'event_status.cancelled_title' | t }}</strong> {{ 'event_status.cancelled_body' | t }}</p>
   </div>
 {% when "ongoing" %}
   <div class="notice notice--live" role="status">
-    <p><strong>Happening now.</strong> This gathering is currently under way.</p>
+    <p><strong>{{ 'event_status.ongoing_title' | t }}</strong> {{ 'event_status.ongoing_body' | t }}</p>
   </div>
 {% when "completed" %}
   <div class="notice notice--muted">
-    <p>This gathering has taken place. {% if event.recording_url %}<a href="{{ event.recording_url }}">Watch the recording</a>.{% else %}<a href="{{ '/archive/' | relative_url }}">Browse the archive</a> for past gatherings.{% endif %}</p>
+    <p>{{ 'event_status.completed_prefix' | t }} {% if event.recording_url %}<a href="{{ event.recording_url }}">{{ 'event_status.recording_link' | t }}</a>.{% else %}<a href="{{ '/archive/' | relative_url }}">{{ 'event_status.archive_link' | t }}</a> {{ 'event_status.archive_suffix' | t }}{% endif %}</p>
   </div>
 {% when "invalid" %}
   <div class="notice notice--muted" role="status">
-    <p><strong>Details being confirmed.</strong> The date or time for this gathering is not yet valid. Please check back.</p>
+    <p><strong>{{ 'event_status.invalid_title' | t }}</strong> {{ 'event_status.invalid_body' | t }}</p>
   </div>
 {% endcase %}

@@ -3,12 +3,12 @@
   <div class="container">
     <div class="site-footer__cta">
       <div>
-        <p class="eyebrow">Come and sit with us</p>
-        <h2>There is a seat<br>waiting for you.</h2>
+        <p class="eyebrow">{{ 'footer.cta_eyebrow' | t }}</p>
+        <h2>{{ 'footer.cta_title' | t }}</h2>
       </div>
       <div class="site-footer__cta-actions">
-        <a class="btn" href="{{ '/schedule/' | relative_url }}">See what is on</a>
-        <a class="btn btn--ghost" href="mailto:{{ org.email }}">Write to us</a>
+        <a class="btn" href="{{ '/schedule/' | relative_url }}">{{ 'footer.cta_schedule' | t }}</a>
+        <a class="btn btn--ghost" href="mailto:{{ org.email }}">{{ 'footer.cta_write' | t }}</a>
       </div>
     </div>
 
@@ -30,24 +30,24 @@
         <p class="site-footer__blurb">{{ org.description }}</p>
       </div>
 
-      <nav class="site-footer__col" aria-label="Explore">
-        <h2 class="site-footer__heading">Explore</h2>
+      <nav class="site-footer__col" aria-label="{{ 'footer.explore' | t }}">
+        <h2 class="site-footer__heading">{{ 'footer.explore' | t }}</h2>
         {% for item in site.data.navigation %}
-          <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
+          <a href="{{ item.url | relative_url }}">{{ item.key | prepend: "nav." | t }}</a>
         {% endfor %}
-        <a href="{{ '/archive/' | relative_url }}">Archive</a>
+        <a href="{{ '/archive/' | relative_url }}">{{ 'footer.archive' | t }}</a>
       </nav>
 
-      <nav class="site-footer__col" aria-label="Programmes">
-        <h2 class="site-footer__heading">Programmes</h2>
-        <a href="{{ '/schedule/' | relative_url }}">Weekly schedule</a>
-        <a href="{{ '/series/' | relative_url }}">Series</a>
-        <a href="{{ '/speakers/' | relative_url }}">Speakers</a>
-        <a href="{{ '/feed.xml' | relative_url }}">Events feed</a>
+      <nav class="site-footer__col" aria-label="{{ 'footer.programmes' | t }}">
+        <h2 class="site-footer__heading">{{ 'footer.programmes' | t }}</h2>
+        <a href="{{ '/schedule/' | relative_url }}">{{ 'footer.weekly_schedule' | t }}</a>
+        <a href="{{ '/series/' | relative_url }}">{{ 'footer.series' | t }}</a>
+        <a href="{{ '/speakers/' | relative_url }}">{{ 'footer.speakers' | t }}</a>
+        <a href="{{ '/feed.xml' | relative_url }}">{{ 'footer.feed' | t }}</a>
       </nav>
 
       <div class="site-footer__col">
-        <h2 class="site-footer__heading">Contact</h2>
+        <h2 class="site-footer__heading">{{ 'footer.contact' | t }}</h2>
         <a href="mailto:{{ org.email }}">{{ org.email }}</a>
         <p>{{ org.location }}</p>
         {% if org.social.instagram or org.social.youtube or org.social.telegram %}
@@ -61,9 +61,9 @@
     </div>
 
     <div class="site-footer__base">
-      <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. All rights reserved.</p>
-      {% if site.demo_mode %}<p class="site-footer__demo">Demo content — replace before publishing.</p>{% endif %}
-      <p>Built with Jekyll · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+      <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. {{ 'footer.rights' | t }}</p>
+      {% if site.demo_mode %}<p class="site-footer__demo">{{ 'demo.footer' | t }}</p>{% endif %}
+      <p>{{ 'footer.built' | t }} · <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
     </div>
   </div>
 </footer>

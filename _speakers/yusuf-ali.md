@@ -2,16 +2,16 @@
 ref: yusuf-ali
 title: Ustadh Yusuf Ali
 role: Teacher
-focus: Fiqh, ethics, and online learning
+focus: Fiqih, etika, dan pembelajaran online
 initials: YA
 bio: >-
-  Yusuf teaches fiqh with a focus on everyday decisions: money, work, family,
-  and the small agreements that hold a community together. He teaches both in
-  person and online.
+  Yusuf mengajar fiqih dengan fokus pada keputusan sehari-hari: uang, pekerjaan,
+  keluarga, dan kesepakatan-kesepakatan kecil yang menjaga komunitas tetap
+  utuh. Ia mengajar secara langsung maupun online.
 website:
 demo: true
 ---
 
-Yusuf's teaching is direct and case-based. He prefers a handful of real situations to a long list of definitions, and he makes space for disagreement without losing clarity.
+Pengajaran Yusuf bersifat langsung dan berbasis kasus. Ia lebih memilih segelintir situasi nyata daripada daftar definisi yang panjang, dan ia memberi ruang untuk perbedaan pendapat tanpa kehilangan kejelasan.
 
-He is a fictional profile created for this demo site. Replace it with verified information before publishing.
+Ia adalah profil fiktif yang dibuat untuk situs demo ini. Ganti dengan informasi terverifikasi sebelum publikasi.

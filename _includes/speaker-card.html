@@ -11,20 +11,20 @@
 <article class="person-card">
   {% if speaker.portrait %}
     <div class="person-card__avatar person-card__avatar--photo">
-      <img src="{{ speaker.portrait | relative_url }}" alt="Portrait of {{ speaker.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
+      <img src="{{ speaker.portrait | relative_url }}" alt="{{ 'common.portrait_of' | t }} {{ speaker.title | escape }}" width="160" height="160" loading="lazy" decoding="async">
     </div>
   {% else %}
     <div class="person-card__avatar" aria-hidden="true">{{ speaker.initials | default: "M" }}</div>
   {% endif %}
   <div class="person-card__body">
-    <p class="person-card__role">{{ speaker.role | default: "Teacher" }}</p>
+    <p class="person-card__role">{% if speaker.role and speaker.role != "Teacher" %}{{ speaker.role }}{% else %}{{ 'common.teacher' | t }}{% endif %}</p>
     <h3><a href="{{ speaker.url | relative_url }}">{{ speaker.title }}</a></h3>
     {% if speaker.focus %}<p class="person-card__focus">{{ speaker.focus }}</p>{% endif %}
     {% if speaker.bio %}<p class="person-card__bio">{{ speaker.bio }}</p>{% endif %}
     {% if next_event %}
-      <p class="person-card__next">Next: <a href="{{ next_event.url | relative_url }}">{{ next_event.title }}</a> · {{ next_event.date | date: "%-d %b" }}</p>
+      <p class="person-card__next">{{ 'speaker.next_prefix' | t }} <a href="{{ next_event.url | relative_url }}">{{ next_event.title }}</a> · {{ next_event.date | ldate: "date_short_no_year" }}</p>
     {% else %}
-      <p class="person-card__next">No upcoming appearances listed.</p>
+      <p class="person-card__next">{{ 'speaker.next_none' | t }}</p>
     {% endif %}
   </div>
 </article>

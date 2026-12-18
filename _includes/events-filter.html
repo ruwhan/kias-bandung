@@ -1,44 +1,47 @@
 {% assign all_upcoming = site.events | where: "is_upcoming_list", true %}
 {% assign all_past = site.events | where: "is_archive", true %}
 
-<div class="events-toolbar js-only" data-event-filters>
+<div class="events-toolbar js-only" data-event-filters
+  data-no-match="{{ 'events_filter.no_match' | t }}"
+  data-showing-one="{{ 'events_filter.showing_one' | t }}"
+  data-showing-other="{{ 'events_filter.showing_other' | t }}">
   <div class="events-toolbar__search">
-    <label class="sr-only" for="event-search">Search events</label>
+    <label class="sr-only" for="event-search">{{ 'events_filter.search_label' | t }}</label>
     {% include icon.html name="search" %}
-    <input type="search" id="event-search" name="q" placeholder="Search title, speaker, or venue" autocomplete="off" data-event-search>
+    <input type="search" id="event-search" name="q" placeholder="{{ 'events_filter.search_placeholder' | t }}" autocomplete="off" data-event-search>
   </div>
 
   <div class="events-toolbar__row">
-    <div class="chip-group" role="group" aria-label="Filter by category">
-      <button type="button" class="chip is-active" data-filter-category="all" aria-pressed="true">All</button>
+    <div class="chip-group" role="group" aria-label="{{ 'events_filter.category_label' | t }}">
+      <button type="button" class="chip is-active" data-filter-category="all" aria-pressed="true">{{ 'events_filter.all' | t }}</button>
       {% for category in site.data.categories %}
-        <button type="button" class="chip" data-filter-category="{{ category.id }}" aria-pressed="false">{{ category.label }}</button>
+        <button type="button" class="chip" data-filter-category="{{ category.id }}" aria-pressed="false">{{ category.id | prepend: "categories." | t }}</button>
       {% endfor %}
     </div>
 
     <div class="events-toolbar__format">
-      <label for="event-format">Format</label>
+      <label for="event-format">{{ 'events_filter.format' | t }}</label>
       <select id="event-format" data-filter-format>
-        <option value="all">All formats</option>
+        <option value="all">{{ 'events_filter.all_formats' | t }}</option>
         {% for format in site.data.formats %}
-          <option value="{{ format.id }}">{{ format.label }}</option>
+          <option value="{{ format.id }}">{{ format.id | prepend: "formats." | t }}</option>
         {% endfor %}
       </select>
     </div>
 
-    <button type="button" class="text-button" data-filter-reset>Reset</button>
+    <button type="button" class="text-button" data-filter-reset>{{ 'events_filter.reset' | t }}</button>
   </div>
 
   <p class="events-toolbar__count" data-filter-count aria-live="polite"></p>
 </div>
 
-<div class="view-tabs js-only" role="tablist" aria-label="Event view">
+<div class="view-tabs js-only" role="tablist" aria-label="{{ 'events_filter.view_label' | t }}">
   <button type="button" role="tab" id="tab-upcoming" aria-controls="upcoming-events" aria-selected="true" data-view-tab="upcoming">
-    Upcoming <span>{{ all_upcoming.size }}</span>
+    {{ 'events_filter.upcoming' | t }} <span>{{ all_upcoming.size }}</span>
   </button>
   <button type="button" role="tab" id="tab-past" aria-controls="past-events" aria-selected="false" data-view-tab="past">
-    Past <span>{{ all_past.size }}</span>
+    {{ 'events_filter.past' | t }} <span>{{ all_past.size }}</span>
   </button>
 </div>
 
-<p class="no-js-only no-js-note">Search and filters need JavaScript. All upcoming and past events are listed below.</p>
+<p class="no-js-only no-js-note">{{ 'events_filter.no_js' | t }}</p>

@@ -1,6 +1,6 @@
 ---
-title: "The Merciful: Session One"
-summary: "The opening session of our series on the names of Allah, on Ar-Rahman."
+title: "Yang Maha Pengasih: Sesi Pertama"
+summary: "Pembuka seri tentang nama-nama Allah, membahas Ar-Rahman."
 date: 2026-09-12
 start_time: "19:30"
 end_time: "21:00"
@@ -9,7 +9,7 @@ status: scheduled
 category: lecture
 format: in_person
 poster: /assets/posters/names-of-allah-mercy.png
-poster_alt: "Deep green poster with gold arcs and the title The Merciful."
+poster_alt: "Poster hijau tua dengan lengkung emas dan judul Yang Maha Pengasih."
 venue:
   name: Al-Amanah Hall
   address: 12 Garden Walk, Jakarta
@@ -23,18 +23,18 @@ recording_url:
 featured: false
 demo: true
 tags:
-  - names of allah
-  - mercy
+  - nama-nama allah
+  - rahmat
 ---
 
-The first session of the series began with Ar-Rahman: the name that opens so many surahs and holds the whole of creation in view.
+Sesi pertama seri ini dibuka dengan Ar-Rahman: nama yang membuka begitu banyak surah dan mencakup seluruh ciptaan.
 
-We considered how mercy is described in the Qur'an, why it is paired so often with knowledge and power, and what it means to begin the day by trusting that the name is true.
+Kita membahas bagaimana rahmat digambarkan dalam Al-Qur'an, mengapa nama ini sering dipasangkan dengan ilmu dan kekuasaan, dan apa artinya memulai hari dengan percaya bahwa nama itu benar.
 
-## Session notes
+## Catatan sesi
 
-- The names are not a list to memorise but a language in which to pray.
-- Mercy appears as both a description of God and a command for how we treat one another.
-- The series continues with further names in later sessions.
+- Nama-nama Allah bukan daftar untuk dihafal, melainkan bahasa untuk berdoa.
+- Rahmat muncul sebagai sifat Allah sekaligus perintah tentang bagaimana memperlakukan satu sama lain.
+- Seri berlanjut dengan nama-nama lain pada sesi berikutnya.
 
-A recording of this session is not currently available.
+Rekaman sesi ini saat ini belum tersedia.

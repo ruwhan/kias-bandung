@@ -1,41 +1,41 @@
 ---
 layout: page
-title: About Majlis
-subtitle: A local community programme of lectures, study circles, and gatherings.
-eyebrow: Who we are
+title: Tentang Majlis
+subtitle: Program komunitas lokal untuk kajian, halaqah, dan pertemuan.
+eyebrow: Siapa kami
 permalink: /about/
 description: >-
-  Majlis is a local, independent community programme of Islamic lectures,
-  study circles, seminars, and gatherings. Everyone is welcome.
+  Majlis adalah program komunitas lokal yang independen untuk kajian, halaqah,
+  seminar, dan pertemuan Islami. Semua orang dipersilakan.
 ---
 
-Majlis is a small, independent community programme. We gather to learn, pray, and look after one another. Our lectures and study circles are open to everyone — long-time neighbours, new arrivals, and anyone simply curious.
+Majlis adalah program komunitas kecil yang independen. Kami berkumpul untuk belajar, berdoa, dan saling menjaga. Kajian dan halaqah kami terbuka untuk semua — tetangga lama, pendatang baru, dan siapa pun yang sekadar ingin tahu.
 
-We are not a platform, a marketplace, or a branch of a larger organisation. We are a group of people who believe that good learning is patient, welcoming, and meant to be lived out in ordinary life.
+Kami bukan platform, marketplace, atau cabang organisasi besar. Kami sekelompok orang yang percaya bahwa belajar yang baik itu sabar, ramah, dan dimaksudkan untuk dijalani dalam kehidupan sehari-hari.
 
-## What we do
+## Apa yang kami lakukan
 
-- **Weekly lectures** on Qur'an, hadith, and the foundations of the faith.
-- **Study circles** for sisters, youth, and anyone looking for a slower pace.
-- **Seminars and intensives** for going deeper into a subject.
-- **Community gatherings** that make room for food, conversation, and friendship.
+- **Kajian mingguan** tentang Al-Qur'an, hadis, dan dasar-dasar keimanan.
+- **Halaqah** untuk muslimah, pemuda, dan siapa pun yang mencari ritme yang lebih tenang.
+- **Seminar dan intensif** untuk mendalami suatu topik.
+- **Pertemuan komunitas** yang menyediakan ruang untuk makan, bercakap-cakap, dan persahabatan.
 
-## What to expect
+## Yang dapat diharapkan
 
-There is no membership and no fee. Come to a session that interests you, sit wherever you are comfortable, and leave whenever you need to. Questions are welcome, and no prior knowledge is assumed.
+Tidak ada keanggotaan dan tidak ada biaya. Datang ke sesi yang menarik bagi Anda, duduk di tempat yang nyaman, dan pulang kapan pun Anda perlu. Pertanyaan dipersilakan, dan tidak perlu pengetahuan awal.
 
-> The best of people are those most beneficial to others.
+> Sebaik-baik manusia adalah yang paling bermanfaat bagi orang lain.
 
-## Visit us
+## Kunjungi kami
 
-Our gatherings are usually held at **{{ site.data.organization.venue.name }}**, {{ site.data.organization.venue.address }}. Check the [schedule]({{ '/schedule/' | relative_url }}) for the next date, or email [{{ site.data.organization.email }}](mailto:{{ site.data.organization.email }}) if you have a question.
+Pertemuan kami biasanya diadakan di **{{ site.data.organization.venue.name }}**, {{ site.data.organization.venue.address }}. Periksa [jadwal]({{ '/schedule/' | relative_url }}) untuk tanggal berikutnya, atau kirim email ke [{{ site.data.organization.email }}](mailto:{{ site.data.organization.email }}) jika ada pertanyaan.
 
 <div id="demo" class="callout" markdown="1">
 
-### About this preview
+### Tentang pratinjau ini
 
-This is a demonstration build. The organisation name, venue, speakers, and all events are fictional placeholders that exist to show the design and publishing workflow. No speaker, venue, date, or affiliation on this site should be treated as real.
+Ini adalah versi demonstrasi. Nama organisasi, tempat, pemateri, dan semua acara adalah placeholder fiktif yang ada untuk menunjukkan desain dan alur publikasi. Tidak ada pemateri, tempat, tanggal, atau afiliasi di situs ini yang boleh dianggap nyata.
 
-Before publishing, replace the sample content in `_events/`, `_speakers/`, `_series/`, `_classes/`, and `_data/organization.yml`, then set `demo_mode: false` in `_config.yml`.
+Sebelum publikasi, ganti konten contoh di `_events/`, `_speakers/`, `_series/`, `_classes/`, dan `_data/organization.yml`, lalu atur `demo_mode: false` di `_config.yml`.
 
 </div>

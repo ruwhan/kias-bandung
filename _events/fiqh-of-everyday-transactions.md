@@ -1,6 +1,6 @@
 ---
-title: "The Fiqh of Everyday Transactions"
-summary: "An online lecture on contracts, debt, trade, and trust in ordinary life."
+title: "Fiqih Transaksi Sehari-hari"
+summary: "Kajian online tentang akad, utang, jual beli, dan amanah dalam kehidupan sehari-hari."
 date: 2026-12-05
 start_time: "20:00"
 end_time: "21:30"
@@ -9,30 +9,30 @@ status: scheduled
 category: lecture
 format: online
 poster: /assets/posters/online-fiqh.png
-poster_alt: "Deep blue poster with teal grid lines and the title The Fiqh of Everyday Transactions, an online lecture."
+poster_alt: "Poster biru tua dengan garis kisi toska dan judul Fiqih Transaksi Sehari-hari, sebuah kajian online."
 venue:
 speakers:
   - yusuf-ali
 series:
-registration_url: "mailto:salam@example.org?subject=Online%20fiqh%20lecture"
+registration_url: "mailto:salam@example.org?subject=Kajian%20fiqih%20online"
 livestream_url:
 recording_url:
-online_note: "The meeting link is sent to registered attendees before the session."
+online_note: "Tautan pertemuan dikirim kepada peserta terdaftar sebelum sesi."
 featured: false
 demo: true
 tags:
-  - fiqh
+  - fiqih
   - online
-  - everyday life
+  - keseharian
 ---
 
-Money, promises, borrowing, buying, and the small agreements that make up a working week — this evening looks at how everyday transactions can be approached with honesty and care.
+Uang, janji, pinjaman, jual beli, dan kesepakatan-kesepakatan kecil yang membentuk sepekan kerja — malam ini kita melihat bagaimana transaksi sehari-hari dapat dijalani dengan jujur dan hati-hati.
 
-The lecture is practical rather than technical. We will work through common situations, ask where the lines are, and leave space for questions from the people living with these decisions.
+Kajian ini bersifat praktis, bukan teknis. Kita akan membahas situasi umum, menanyakan batasannya, dan menyisakan ruang untuk pertanyaan dari orang-orang yang menjalani keputusan tersebut.
 
-## Joining online
+## Bergabung secara online
 
-- The session runs from 20:00 to 21:30 Jakarta time (GMT+7).
-- Register by email and you will receive the meeting link.
-- A recording is not guaranteed; please join live if you can.
-- Questions can be sent in advance with your registration.
+- Sesi berlangsung pukul 20.00–21.30 WIB (GMT+7).
+- Daftar melalui email dan Anda akan menerima tautan pertemuan.
+- Rekaman belum tentu tersedia; silakan hadir langsung bila memungkinkan.
+- Pertanyaan dapat dikirim lebih awal bersama pendaftaran.

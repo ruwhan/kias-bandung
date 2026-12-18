@@ -1,6 +1,6 @@
 ---
-title: "Seerah Intensive: The Makkan Years"
-summary: "A one-day study of the early life of the Prophet Muhammad (peace be upon him), his character, and the first community."
+title: "Intensif Seerah: Tahun-Tahun Makkah"
+summary: "Kajian sehari tentang kehidupan awal Nabi Muhammad ﷺ, akhlaknya, dan komunitas pertama."
 date: 2026-11-21
 start_time: "09:00"
 end_time: "15:00"
@@ -9,7 +9,7 @@ status: scheduled
 category: seminar
 format: in_person
 poster: /assets/posters/seerah-intensive.png
-poster_alt: "Warm brown poster with a gold arch and the title The Makkan Years: A One-Day Seerah Intensive."
+poster_alt: "Poster cokelat hangat dengan lengkung emas dan judul Tahun-Tahun Makkah: Intensif Seerah Sehari."
 venue:
   name: Al-Amanah Hall
   address: 12 Garden Walk, Jakarta
@@ -27,26 +27,26 @@ tags:
   - seminar
 agenda:
   - time: "09:00"
-    title: Arrival and opening recitation
+    title: Kedatangan dan pembacaan pembuka
   - time: "09:30"
-    title: "Before the call: the world into which he was born"
+    title: "Sebelum seruan: dunia tempat beliau dilahirkan"
   - time: "11:00"
-    title: Break
+    title: Istirahat
   - time: "11:20"
-    title: The first revelation and the first community
+    title: Wahyu pertama dan komunitas pertama
   - time: "13:00"
-    title: Lunch
+    title: Makan siang
   - time: "14:00"
-    title: Lessons for a community today
+    title: Pelajaran untuk komunitas masa kini
 ---
 
-A full day with the early seerah: not only the sequence of events, but the character that held the first community together through uncertainty, hardship, and slow growth.
+Seharian penuh membahas seerah awal: bukan hanya urutan peristiwa, tetapi akhlak yang menjaga komunitas pertama tetap utuh melalui ketidakpastian, kesulitan, dan pertumbuhan yang lambat.
 
-We will move carefully through the Makkan period, pausing on the people, places, and choices that shaped it. The aim is not to rush through a timeline, but to let the story speak to how we live now.
+Kita akan menelusuri periode Makkah dengan cermat, berhenti sejenak pada orang, tempat, dan pilihan yang membentuknya. Tujuannya bukan tergesa-gesa mengikuti garis waktu, melainkan membiarkan kisahnya berbicara tentang cara kita hidup sekarang.
 
-## Good to know
+## Perlu diketahui
 
-- The day runs from 09:00 to 15:00, including breaks and lunch.
-- Please bring a notebook; printed timelines will be provided.
-- Lunch is shared — bring a dish if you are able.
-- Suitable for adults and older teenagers.
+- Hari berlangsung pukul 09.00–15.00, termasuk istirahat dan makan siang.
+- Silakan bawa buku catatan; garis waktu cetak akan disediakan.
+- Makan siang bersama — bawalah hidangan bila mampu.
+- Cocok untuk dewasa dan remaja yang lebih besar.

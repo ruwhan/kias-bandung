@@ -1,10 +1,10 @@
 ---
 ref: arabic-foundations
-title: Arabic Foundations
+title: Dasar-Dasar Bahasa Arab
 teacher: yusuf-ali
 description: >-
-  A practical introduction to Qur'anic Arabic for adults. Reading, vocabulary,
-  and simple grammar, built week by week.
+  Pengantar praktis bahasa Arab Al-Qur'an untuk dewasa. Bacaan, kosakata, dan
+  tata bahasa sederhana, dibangun pekan demi pekan.
 day: Saturday
 day_order: 6
 start_time: "09:00"
@@ -12,14 +12,14 @@ end_time: "10:30"
 timezone: "Asia/Jakarta"
 format: online
 venue:
-online_note: "Join live online; the link is sent to enrolled students each week."
-recurrence: Every Saturday
+online_note: "Bergabung langsung secara online; tautan dikirim kepada siswa terdaftar setiap pekan."
+recurrence: Setiap Sabtu
 start_date: 2026-09-05
 end_date:
 exceptions: []
 demo: true
 ---
 
-The class moves at a steady pace and assumes no previous Arabic. Students are encouraged to attend live, but a short recap is shared after each session.
+Kelas berjalan dengan ritme yang stabil dan tidak mengandaikan pengetahuan bahasa Arab sebelumnya. Siswa dianjurkan hadir langsung, tetapi ringkasan singkat dibagikan setelah setiap sesi.
 
-Enrolment is by email so that the weekly link and materials can be sent.
+Pendaftaran melalui email agar tautan dan materi mingguan dapat dikirim.

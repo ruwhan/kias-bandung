@@ -4,12 +4,16 @@
 # before publishing real content.
 # ---------------------------------------------------------------------------
 title: Majlis
-tagline: A community of learning
+tagline: Komunitas pembelajaran
 description: >-
-  An independent community programme of lectures, study circles, seminars, and
-  gatherings. Explore what is coming up and find your place among us.
+  Program komunitas independen untuk kajian, halaqah, seminar, dan pertemuan.
+  Lihat acara yang akan datang dan temukan tempat Anda di antara kami.
 author: Majlis
-lang: en
+lang: id
+default_lang: id
+languages:
+  - id
+  - en
 timezone: Asia/Jakarta
 
 # Deployment target. For a GitHub Pages project site use:

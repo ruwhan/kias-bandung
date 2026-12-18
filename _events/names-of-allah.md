@@ -1,6 +1,6 @@
 ---
-title: "The Names of Allah: Living the Ninety-Nine"
-summary: "A lecture series on knowing the divine names and letting them shape ordinary life."
+title: "Nama-Nama Allah: Menghidupi Sembilan Puluh Sembilan"
+summary: "Seri kajian untuk mengenal nama-nama ilahi dan membiarkannya membentuk kehidupan sehari-hari."
 date: 2026-11-14
 start_time: "19:30"
 end_time: "21:00"
@@ -9,7 +9,7 @@ status: scheduled
 category: lecture
 format: in_person
 poster: /assets/posters/names-of-allah.png
-poster_alt: "Dark green poster with a gold geometric star and the title The Names of Allah: Living the Ninety-Nine."
+poster_alt: "Poster hijau gelap dengan bintang geometris emas dan judul Nama-Nama Allah: Menghidupi Sembilan Puluh Sembilan."
 venue:
   name: Al-Amanah Hall
   address: 12 Garden Walk, Jakarta
@@ -23,27 +23,27 @@ recording_url:
 featured: true
 demo: true
 tags:
-  - names of allah
-  - faith
-  - lecture series
+  - nama-nama allah
+  - iman
+  - seri kajian
 agenda:
   - time: "19:00"
-    title: Doors open and tea
+    title: Pintu dibuka dan teh
   - time: "19:30"
-    title: Knowing the names, living their meaning
+    title: Mengenal nama-nama-Nya, menghidupi maknanya
   - time: "20:45"
-    title: Questions and closing reflection
+    title: Tanya jawab dan refleksi penutup
 ---
 
-Some names we repeat every day. This series asks what changes when we allow those names to settle into the way we speak, work, forgive, and rest.
+Ada nama-nama yang kita ulang setiap hari. Seri ini menanyakan apa yang berubah ketika kita membiarkan nama-nama itu meresap ke cara kita berbicara, bekerja, memaafkan, dan beristirahat.
 
-This opening session looks at the place of the divine names in the life of a believer, why the Qur'an returns to them so often, and how a single name can reframe an ordinary afternoon.
+Sesi pembuka ini membahas kedudukan nama-nama ilahi dalam kehidupan seorang mukmin, mengapa Al-Qur'an sering kembali kepadanya, dan bagaimana satu nama dapat mengubah cara kita memandang sore yang biasa.
 
-No prior study is required. Bring a notebook and a question.
+Tidak diperlukan kajian sebelumnya. Bawa buku catatan dan satu pertanyaan.
 
-## Good to know
+## Perlu diketahui
 
-- Doors open at 19:00; the lecture begins at 19:30.
-- Free to attend, no registration needed.
-- Light refreshments are served after the session.
-- The hall has step-free access.
+- Pintu dibuka pukul 19.00; kajian dimulai pukul 19.30.
+- Gratis, tidak perlu mendaftar.
+- Hidangan ringan disajikan setelah sesi.
+- Aula memiliki akses tanpa tangga.

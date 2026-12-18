@@ -1,10 +1,10 @@
-- label: Events
+- key: events
   url: /events/
-- label: Schedule
+- key: schedule
   url: /schedule/
-- label: Series
+- key: series
   url: /series/
-- label: Speakers
+- key: speakers
   url: /speakers/
-- label: About
+- key: about
   url: /about/

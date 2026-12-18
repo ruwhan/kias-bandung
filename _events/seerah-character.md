@@ -1,6 +1,6 @@
 ---
-title: "The Prophet's Character: Mercy in Everyday Life"
-summary: "An evening of seerah reflecting on gentleness, patience, and good company."
+title: "Akhlak Nabi: Rahmat dalam Kehidupan Sehari-hari"
+summary: "Malam seerah yang merenungkan kelembutan, kesabaran, dan pergaulan yang baik."
 date: 2026-10-04
 start_time: "19:30"
 end_time: "21:00"
@@ -9,7 +9,7 @@ status: scheduled
 category: lecture
 format: in_person
 poster: /assets/posters/seerah-character.png
-poster_alt: "Deep brown poster with a gold arch and crescent, titled The Prophet's Character."
+poster_alt: "Poster cokelat tua dengan lengkung dan bulan sabit emas, berjudul Akhlak Nabi."
 venue:
   name: Al-Amanah Hall
   address: 12 Garden Walk, Jakarta
@@ -24,17 +24,17 @@ featured: false
 demo: true
 tags:
   - seerah
-  - character
+  - akhlak
 ---
 
-We spent an evening with the character of the Prophet Muhammad (peace be upon him): his gentleness with family, his patience with neighbours, and the way he made room for people who were easy to overlook.
+Kita menghabiskan satu malam bersama akhlak Nabi Muhammad ﷺ: kelembutannya kepada keluarga, kesabarannya kepada tetangga, dan caranya memberi ruang bagi orang-orang yang mudah terlewatkan.
 
-The session drew on well-known incidents from the seerah and asked a simple question of each one: what would this look like in a ordinary week, in an ordinary home, with the people we actually live beside?
+Sesi ini mengangkat peristiwa-peristiwa yang dikenal dalam seerah dan menanyakan hal sederhana pada masing-masingnya: bagaimana wujudnya dalam pekan biasa, di rumah biasa, bersama orang-orang yang benar-benar kita tinggali?
 
-## From the evening
+## Dari malam itu
 
-- Mercy is not softness without principle; it is strength with restraint.
-- Small courtesies carry a long memory in a community.
-- Good character is learned by proximity, not only by study.
+- Rahmat bukan kelembutan tanpa prinsip; ia kekuatan yang terkendali.
+- Kesantunan kecil meninggalkan kesan panjang dalam komunitas.
+- Akhlak yang baik dipelajari melalui kedekatan, bukan hanya melalui kajian.
 
-A recording of this session is not currently available.
+Rekaman sesi ini saat ini belum tersedia.

@@ -10,7 +10,7 @@ category: seminar
 format: in_person
 poster: /assets/posters/ya-robb-satukan-hati-kami.webp
 poster_2x: /assets/posters/ya-robb-satukan-hati-kami-2048.webp
-poster_alt: "Poster with a sunset mosque scene inside an ornate gold arch, advertising Kajian Islam Ilmiah Priangan and a four-session rundown."
+poster_alt: "Poster dengan pemandangan masjid saat matahari terbenam di dalam lengkung emas berhias, mengiklankan Kajian Islam Ilmiah Priangan dan susunan acara empat sesi."
 venue:
   name: Masjid Agung Cimahi (MAC)
   address: Jl. Kaum No. 1, Kota Cimahi, Jawa Barat
@@ -41,9 +41,9 @@ agenda:
     title: "Sesi 4 · Ketika Persaudaraan Melahirkan Amal Jariyah — Al Ustadz Muhammad 'Umar As Sewed"
 ---
 
-Kajian Islam Ilmiah Priangan with the theme **"Ya Robb... Satukan Hati Kami dalam Kebaikan-Mu"** is held on Saturday, 26 December 2026 (17 Rajab 1448 H), at Masjid Agung Cimahi (MAC), Jl. Kaum No. 1, Kota Cimahi, Jawa Barat.
+Kajian Islam Ilmiah Priangan bertema **"Ya Robb... Satukan Hati Kami dalam Kebaikan-Mu"** digelar pada Sabtu, 26 Desember 2026 (17 Rajab 1448 H), di Masjid Agung Cimahi (MAC), Jl. Kaum No. 1, Kota Cimahi, Jawa Barat.
 
-The programme runs from 08:00 to 15:15 WIB and is open to the public for men and women.
+Program berlangsung pukul 08.00–15.15 WIB dan terbuka untuk umum (pria/wanita).
 
 ## Rundown acara
 
@@ -51,5 +51,3 @@ The programme runs from 08:00 to 15:15 WIB and is open to the public for men and
 - **Sesi 2 · 10:00–11:00** — Bersihkan Hati, Hilangkan Sekat di Antara Kita — Al Ustadz Muhammad Rijal, Lc
 - **Sesi 3 · 13:00–14:00** — Merajut Ukhuwah di Tengah Perbedaan — Al Ustadz Qomar Zainuddin Abdullah, Lc
 - **Sesi 4 · 14:00–15:00** — Ketika Persaudaraan Melahirkan Amal Jariyah — Al Ustadz Muhammad 'Umar As Sewed
-
-Terbuka untuk umum (pria/wanita).

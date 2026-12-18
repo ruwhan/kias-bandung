@@ -1,14 +1,14 @@
 ---
 ref: names-of-allah
-title: The Names of Allah
+title: Nama-Nama Allah
 description: >-
-  A lecture series on knowing the divine names and letting them shape ordinary
-  life.
+  Seri kajian untuk mengenal nama-nama ilahi dan membiarkannya membentuk
+  kehidupan sehari-hari.
 artwork: /assets/posters/names-of-allah.png
-artwork_alt: "Gold geometric star on a deep green field."
+artwork_alt: "Bintang geometris emas di atas bidang hijau tua."
 demo: true
 ---
 
-The names of Allah are not a list to memorise but a language in which to pray, speak, and make decisions. Across this series we take one name at a time, asking what it means and how it changes the way we live.
+Nama-nama Allah bukan daftar untuk dihafal, melainkan bahasa untuk berdoa, berbicara, dan mengambil keputusan. Dalam seri ini kita mengambil satu nama setiap kali, menanyakan maknanya dan bagaimana ia mengubah cara kita hidup.
 
-Sessions are standalone, though they are richer when followed in sequence. No prior study is required.
+Sesi berdiri sendiri, meski lebih kaya bila diikuti berurutan. Tidak diperlukan kajian sebelumnya.

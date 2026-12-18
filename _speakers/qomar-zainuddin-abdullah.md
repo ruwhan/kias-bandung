@@ -4,13 +4,13 @@ title: "Al Ustadz Qomar Zainuddin Abdullah, Lc"
 role: Teacher
 initials: QA
 bio: >-
-  Qomar Zainuddin Abdullah is a teacher and the pengasuh of Pondok Pesantren
-  Daarul Atsar in Kedu, Temanggung, Central Java. His work focuses on manhaj
-  and aqidah, and he is listed as a speaker at Kajian Islam Ilmiah Priangan.
+  Qomar Zainuddin Abdullah adalah pengajar dan pengasuh Pondok Pesantren
+  Daarul Atsar di Kedu, Temanggung, Jawa Tengah. Fokusnya pada manhaj dan
+  aqidah, dan ia tercantum sebagai pemateri di Kajian Islam Ilmiah Priangan.
 website:
 demo: false
 ---
 
-Al Ustadz Qomar Zainuddin Abdullah, Lc (hafizhahullah) is the pengasuh of Pondok Pesantren Daarul Atsar in Salamsari, Kedu, Temanggung, Central Java. His writings have appeared in Majalah Asy Syariah, where he has served as editor-in-chief, with a focus on manhaj and aqidah.
+Al Ustadz Qomar Zainuddin Abdullah, Lc (hafizhahullah) adalah pengasuh Pondok Pesantren Daarul Atsar di Salamsari, Kedu, Temanggung, Jawa Tengah. Tulisan-tulisannya telah dimuat di Majalah Asy Syariah, tempat ia pernah menjabat sebagai pemimpin redaksi, dengan fokus pada manhaj dan aqidah.
 
-He is listed as a speaker at Kajian Islam Ilmiah Priangan on 26 December 2026.
+Ia tercantum sebagai pemateri di Kajian Islam Ilmiah Priangan pada 26 Desember 2026.

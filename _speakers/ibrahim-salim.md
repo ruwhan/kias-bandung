@@ -2,16 +2,16 @@
 ref: ibrahim-salim
 title: Ustadh Ibrahim Salim
 role: Teacher
-focus: Qur'an, seerah, and community study
+focus: Al-Qur'an, seerah, dan kajian komunitas
 initials: IS
 bio: >-
-  Ibrahim teaches Qur'an and seerah with an emphasis on patient reading and
-  ordinary practice. He has spent years in community education and enjoys
-  making difficult texts feel approachable.
+  Ibrahim mengajar Al-Qur'an dan seerah dengan penekanan pada pembacaan yang
+  sabar dan praktik sehari-hari. Ia telah bertahun-tahun berkecimpung dalam
+  pendidikan komunitas dan senang membuat teks yang sulit terasa mudah didekati.
 website:
 demo: true
 ---
 
-Ibrahim leads the weekly tafsir and the seerah programme at Majlis. His sessions tend to move slowly, leave room for questions, and return often to the question of what a text asks of us on a Tuesday afternoon.
+Ibrahim memimpin tafsir mingguan dan program seerah di Majlis. Sesi-sesinya cenderung berjalan perlahan, memberi ruang untuk pertanyaan, dan sering kembali pada pertanyaan tentang apa yang diminta teks dari kita pada sore hari Selasa.
 
-He is a fictional profile created for this demo site. Replace it with verified information before publishing.
+Ia adalah profil fiktif yang dibuat untuk situs demo ini. Ganti dengan informasi terverifikasi sebelum publikasi.

@@ -17,7 +17,7 @@
       navToggle.setAttribute("aria-expanded", String(open));
       nav.classList.toggle("is-open", open);
       const label = navToggle.querySelector(".nav-toggle__label");
-      if (label) label.textContent = open ? "Close" : "Menu";
+      if (label) label.textContent = open ? (navToggle.dataset.labelClose || "Close") : (navToggle.dataset.labelOpen || "Menu");
     };
 
     navToggle.addEventListener("click", () => {
@@ -99,6 +99,10 @@
   const tabs = Array.from(document.querySelectorAll("[data-view-tab]"));
   const cards = Array.from(document.querySelectorAll("[data-event-card]"));
 
+  const noMatchText = filterRoot.dataset.noMatch || "No events match";
+  const showingOne = filterRoot.dataset.showingOne || "Showing {count} event";
+  const showingOther = filterRoot.dataset.showingOther || "Showing {count} events";
+
   const state = {
     query: "",
     category: "all",
@@ -140,7 +144,8 @@
       : cards.filter((card) => !card.hidden).length;
 
     if (countOutput) {
-      countOutput.textContent = visible === 0 ? "No events match" : `Showing ${visible} event${visible === 1 ? "" : "s"}`;
+      const template = visible === 1 ? showingOne : showingOther;
+      countOutput.textContent = visible === 0 ? noMatchText : template.replace("{count}", String(visible));
     }
   };
 

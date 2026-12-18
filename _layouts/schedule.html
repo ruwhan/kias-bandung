@@ -3,20 +3,21 @@ layout: default
 ---
 
 {% assign classes = site.classes | sort: "day_order" %}
-{% assign day_names = "Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday" | split: "," %}
+{% assign translation = site.data.i18n[site.lang] | default: site.data.i18n[site.default_lang] %}
+{% assign day_names = translation.weekdays %}
 
 <header class="page-hero">
   <div class="container page-hero__inner">
-    <p class="eyebrow">The weekly rhythm</p>
-    <h1>Recurring schedule</h1>
-    <p class="page-hero__lede">Classes, circles, and study programmes that meet regularly. One-off events live in the <a href="{{ '/events/' | relative_url }}">events calendar</a>.</p>
+    <p class="eyebrow">{{ 'schedule.eyebrow' | t }}</p>
+    <h1>{{ 'schedule.title' | t }}</h1>
+    <p class="page-hero__lede">{{ 'schedule.lede_prefix' | t }}<a href="{{ '/events/' | relative_url }}">{{ 'schedule.events_link' | t }}</a>{{ 'schedule.lede_suffix' | t }}</p>
   </div>
 </header>
 
 <div class="container page-body page-body--wide">
   <div class="schedule-note">
-    <h2>How to read this page</h2>
-    <p>Each programme meets at the time and in the timezone shown. Temporary cancellations are listed with the class. A recurring class is not the same as a one-off event: check the <a href="{{ '/events/' | relative_url }}">events calendar</a> for special dates.</p>
+    <h2>{{ 'schedule.note_heading' | t }}</h2>
+    <p>{{ 'schedule.note_prefix' | t }}<a href="{{ '/events/' | relative_url }}">{{ 'schedule.note_link' | t }}</a>{{ 'schedule.note_suffix' | t }}</p>
   </div>
 
   <div class="week-schedule">
@@ -40,10 +41,10 @@ layout: default
 
   <div class="callout callout--split">
     <div>
-      <p class="eyebrow">Also on</p>
-      <h2>One-off events</h2>
-      <p>Seminars, conferences, guest lectures, and community gatherings are published separately so their details stay precise.</p>
+      <p class="eyebrow">{{ 'schedule.callout_eyebrow' | t }}</p>
+      <h2>{{ 'schedule.callout_title' | t }}</h2>
+      <p>{{ 'schedule.callout_body' | t }}</p>
     </div>
-    <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">Open the events calendar {% include icon.html name="arrow-right" %}</a>
+    <a class="btn btn--ghost" href="{{ '/events/' | relative_url }}">{{ 'schedule.open_calendar' | t }} {% include icon.html name="arrow-right" %}</a>
   </div>
 </div>

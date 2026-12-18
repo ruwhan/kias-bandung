@@ -10,7 +10,7 @@
   <div class="class-card__body">
     <p class="class-card__kicker">
       <span>{{ class.recurrence }}</span>
-      <span>{{ format.label | default: class.format }}</span>
+      <span>{{ class.format | prepend: "formats." | t }}</span>
       <span>{{ class.timezone }}</span>
     </p>
     <h3>{{ class.title }}</h3>
@@ -18,12 +18,12 @@
     <p class="class-card__meta">
       {% if teacher %}<a href="{{ teacher.url | relative_url }}">{{ teacher.title }}</a>{% endif %}
       <span aria-hidden="true">·</span>
-      <span>{% if class.format == "online" %}{{ class.online_note | default: "Online" }}{% else %}{{ class.venue.name }}{% endif %}</span>
+      <span>{% if class.format == "online" %}{% if class.online_note %}{{ class.online_note }}{% else %}{{ 'common.online' | t }}{% endif %}{% else %}{{ class.venue.name }}{% endif %}</span>
     </p>
     {% if class.exceptions.size > 0 %}
       <ul class="class-card__exceptions">
         {% for exception in class.exceptions %}
-          <li><strong>No class {{ exception.date | date: "%-d %b" }}:</strong> {{ exception.note }}</li>
+          <li><strong>{{ 'schedule.no_class_prefix' | t }} {{ exception.date | ldate: "date_short_no_year" }}:</strong> {{ exception.note }}</li>
         {% endfor %}
       </ul>
     {% endif %}
