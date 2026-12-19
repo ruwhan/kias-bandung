@@ -14,7 +14,7 @@ poster_alt: "Poster dengan pemandangan masjid saat matahari terbenam di dalam le
 venue:
   name: Masjid Agung Cimahi (MAC)
   address: Jl. Kaum No. 1, Kota Cimahi, Jawa Barat
-  maps_url:
+  maps_url: https://maps.app.goo.gl/xFmypxEAuep8yvpT7
 speakers:
   - abdul-muthi-sutarman
   - muhammad-rijal
