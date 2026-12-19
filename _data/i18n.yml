@@ -113,7 +113,7 @@ id:
     empty: Arsip masih kosong. Acara yang telah lalu dan rekaman akan muncul di sini setelah berlangsung.
     browse_upcoming: Lihat acara mendatang
   schedule:
-    eyebrow: Ritme mingguan
+    eyebrow: Kajian Rutin
     title: Jadwal rutin
     lede_prefix: "Kelas, halaqah, dan program kajian yang berlangsung rutin. Acara sekali waktu ada di "
     events_link: kalender acara
@@ -156,7 +156,7 @@ id:
     next_prefix: "Berikutnya:"
     next_none: Belum ada penampilan mendatang yang tercantum.
   speakers_page:
-    eyebrow: Orang-orangnya
+    eyebrow: Asatidzah
     title: Pemateri &amp; pengajar
     lede: Para pengajar, tuan rumah, dan kawan belajar yang memimpin kajian, halaqah, dan intensif kami.
     sr_only: Semua pemateri
@@ -177,7 +177,7 @@ id:
     next_gathering: Pertemuan berikutnya
     fallback_title_1: "Berkumpul."
     fallback_title_2: "Belajar. Bawa pulang."
-    fallback_weekly: Lihat ritme mingguan
+    fallback_weekly: Lihat kajian rutin
     fallback_browse: Telusuri acara
     empty_dates: Tanggal baru sedang disiapkan.
     ask_next: Tanyakan apa yang berikutnya
@@ -188,11 +188,11 @@ id:
     no_upcoming: Belum ada pertemuan yang dijadwalkan saat ini. Tanggal baru ditambahkan begitu dikonfirmasi.
     see_weekly: Lihat program mingguan
     programmes_eyebrow: Setiap pekan
-    programmes_heading: Ritme mingguan
+    programmes_heading: Kajian Rutin
     full_schedule: Jadwal lengkap
     no_programmes: Program rutin kami sedang dikonfirmasi. Silakan periksa kembali nanti.
-    speakers_eyebrow: Orang-orangnya
-    speakers_heading: Dengan siapa Anda akan belajar
+    speakers_eyebrow: Asatidzah
+    speakers_heading: Narasumber
     all_speakers: Semua pemateri
     archive_eyebrow: Dari arsip
     archive_heading: Baru-baru ini berlangsung
