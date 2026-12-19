@@ -4,6 +4,10 @@
 <meta name="color-scheme" content="dark">
 <script>document.documentElement.classList.replace("no-js", "js");</script>
 {% seo %}
+{% if page.collection == "events" %}
+  {% for tag in page.tags %}<meta property="article:tag" content="{{ tag | escape }}">
+  {% endfor %}
+{% endif %}
 <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
