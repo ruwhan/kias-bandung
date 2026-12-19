@@ -86,6 +86,7 @@ in feeds and structured data.
 | `format` | yes | `in_person`, `online`, or `hybrid` |
 | `poster` | recommended | Local `/assets/...` path; a fallback is used if absent |
 | `poster_2x` | optional | Higher-resolution local `/assets/...` path, served as `2x` in the image `srcset` |
+| `share_image` | optional | Social preview image (1200×630 JPEG/PNG recommended). If omitted, `/assets/share/<slug>.jpg` is used when present, otherwise the poster |
 | `poster_alt` | required with a poster | Describe the artwork, not the event |
 | `venue` | in person / hybrid | `name` and `address`; `maps_url` optional |
 | `speakers` | optional | Array of refs from `_speakers/` |

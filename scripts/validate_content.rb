@@ -205,6 +205,10 @@ module Validator
         result.warning(file, "poster_alt is required when a poster is set") if data["poster_alt"].to_s.strip.empty?
       end
 
+      if data["share_image"] && !local_file?(data["share_image"])
+        result.error(file, "share_image does not exist: #{data["share_image"]}")
+      end
+
       if %w[in_person hybrid].include?(format)
         venue = data["venue"]
         if !venue.is_a?(Hash) || venue["name"].to_s.strip.empty? || venue["address"].to_s.strip.empty?
