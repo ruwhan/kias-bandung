@@ -19,7 +19,7 @@ timezone: Asia/Jakarta
 # Deployment target. For a GitHub Pages project site use:
 #   url: "https://USERNAME.github.io"
 #   baseurl: "/REPOSITORY"
-url: "https://majlis.example.org"
+url: "https://ruwhan.github.io"
 baseurl: ""
 
 logo: /assets/images/logo-512.png
