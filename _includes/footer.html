@@ -33,7 +33,9 @@
       <nav class="site-footer__col" aria-label="{{ 'footer.explore' | t }}">
         <h2 class="site-footer__heading">{{ 'footer.explore' | t }}</h2>
         {% for item in site.data.navigation %}
-          <a href="{{ item.url | relative_url }}">{{ item.key | prepend: "nav." | t }}</a>
+          {% unless item.hidden %}
+            <a href="{{ item.url | relative_url }}">{{ item.key | prepend: "nav." | t }}</a>
+          {% endunless %}
         {% endfor %}
         <a href="{{ '/archive/' | relative_url }}">{{ 'footer.archive' | t }}</a>
       </nav>
@@ -41,7 +43,7 @@
       <nav class="site-footer__col" aria-label="{{ 'footer.programmes' | t }}">
         <h2 class="site-footer__heading">{{ 'footer.programmes' | t }}</h2>
         <a href="{{ '/schedule/' | relative_url }}">{{ 'footer.weekly_schedule' | t }}</a>
-        <a href="{{ '/series/' | relative_url }}">{{ 'footer.series' | t }}</a>
+        {% if site.show_series %}<a href="{{ '/series/' | relative_url }}">{{ 'footer.series' | t }}</a>{% endif %}
         <a href="{{ '/speakers/' | relative_url }}">{{ 'footer.speakers' | t }}</a>
         <a href="{{ '/feed.xml' | relative_url }}">{{ 'footer.feed' | t }}</a>
       </nav>

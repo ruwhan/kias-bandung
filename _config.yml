@@ -29,6 +29,10 @@ title_separator: "—"
 # Show the sample-content notice. Set to false once real content is published.
 demo_mode: true
 
+# Series pages and links are available in development, and hidden from
+# production builds by default. Source content stays in place.
+show_series_in_production: false
+
 # ---------------------------------------------------------------------------
 # Collections
 # Filenames are the stable slugs: _events/names-of-allah.md -> /events/names-of-allah/

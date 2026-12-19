@@ -24,15 +24,17 @@
     <nav id="primary-nav" class="site-nav" aria-label="{{ 'nav.primary' | t }}" data-nav>
       <ul class="site-nav__list">
         {% for item in site.data.navigation %}
-          {% assign is_current = false %}
-          {% if page.url == item.url %}
-            {% assign is_current = true %}
-          {% elsif item.url != "/" and page.url contains item.url %}
-            {% assign is_current = true %}
-          {% endif %}
-          <li>
-            <a href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>{{ item.key | prepend: "nav." | t }}</a>
-          </li>
+          {% unless item.hidden %}
+            {% assign is_current = false %}
+            {% if page.url == item.url %}
+              {% assign is_current = true %}
+            {% elsif item.url != "/" and page.url contains item.url %}
+              {% assign is_current = true %}
+            {% endif %}
+            <li>
+              <a href="{{ item.url | relative_url }}"{% if is_current %} aria-current="page"{% endif %}>{{ item.key | prepend: "nav." | t }}</a>
+            </li>
+          {% endunless %}
         {% endfor %}
         <li class="site-nav__cta">
           <a class="btn btn--small btn--outline" href="{{ '/contact/' | relative_url }}">{{ 'nav.contact' | t }}</a>

@@ -9,7 +9,7 @@ layout: default
 <article class="series-page">
   <header class="series-hero">
     <div class="container">
-      <a class="back-link" href="{{ '/series/' | relative_url }}">&larr; {{ 'series.back' | t }}</a>
+      {% if site.show_series %}<a class="back-link" href="{{ '/series/' | relative_url }}">&larr; {{ 'series.back' | t }}</a>{% endif %}
       <div class="series-hero__grid">
         <div>
           <p class="eyebrow">{{ 'series.eyebrow_prefix' | t }}{{ series_events.size }} {% if series_events.size == 1 %}{{ 'series.sessions_one' | t }}{% else %}{{ 'series.sessions_other' | t }}{% endif %}</p>
