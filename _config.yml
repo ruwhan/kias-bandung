@@ -3,12 +3,12 @@
 # Replace the placeholder organization name, domain, and contact details
 # before publishing real content.
 # ---------------------------------------------------------------------------
-title: Majlis
-tagline: Komunitas pembelajaran
+title: "KIAS Bandung"
+tagline: "Kajian Islam/Ahlus-Sunnah Bandung"
 description: >-
   Program komunitas independen untuk kajian, halaqah, seminar, dan pertemuan.
   Lihat acara yang akan datang dan temukan tempat Anda di antara kami.
-author: Majlis
+author: "KIAS Bandung"
 lang: id
 default_lang: id
 languages:
