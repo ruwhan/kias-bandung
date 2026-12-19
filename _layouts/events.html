@@ -52,3 +52,35 @@ layout: default
     {% endif %}
   </section>
 </div>
+
+{% assign item_position = 0 %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": {{ '/events/' | absolute_url | append: '#events' | jsonify }},
+  "name": {{ page.title | append: ' — ' | append: site.title | jsonify }},
+  "url": {{ '/events/' | absolute_url | jsonify }},
+  "numberOfItems": {{ upcoming_events.size | plus: past_events.size }},
+  "itemListElement": [
+    {% for event in upcoming_events %}
+      {% assign item_position = item_position | plus: 1 %}
+      {
+        "@type": "ListItem",
+        "position": {{ item_position }},
+        "url": {{ event.url | absolute_url | jsonify }},
+        "name": {{ event.title | jsonify }}
+      }{% if forloop.last and past_events.size == 0 %}{% else %},{% endif %}
+    {% endfor %}
+    {% for event in past_events %}
+      {% assign item_position = item_position | plus: 1 %}
+      {
+        "@type": "ListItem",
+        "position": {{ item_position }},
+        "url": {{ event.url | absolute_url | jsonify }},
+        "name": {{ event.title | jsonify }}
+      }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ]
+}
+</script>

@@ -19,6 +19,9 @@ module Majlis
         summary = data["summary"].to_s.strip
         data["description"] = summary unless summary.empty?
 
+        seo = data["seo"].is_a?(Hash) ? data["seo"] : {}
+        data["seo"] = seo.merge("type" => "WebPage") unless seo.key?("type")
+
         poster = data["poster"].to_s.strip
         share_image = data["share_image"].to_s.strip
         slug = File.basename(doc.path, ".*")

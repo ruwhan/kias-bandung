@@ -16,13 +16,13 @@
       <rect x="0" y="0" width="34" height="34" rx="4"/>
       <rect x="0" y="0" width="34" height="34" rx="4" transform="rotate(45 17 17)"/>
     </g>
-    <text x="52" y="24" fill="#F5F0E6" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="7">MAJLIS</text>
+    <text x="52" y="24" fill="#F5F0E6" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5">KIAS BANDUNG</text>
   </g>
-  <text x="84" y="292" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="400">A community</text>
-  <text x="84" y="386" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-style="italic">of learning.</text>
-  <text x="84" y="466" fill="#A9B8B0" font-family="Helvetica, Arial, sans-serif" font-size="24">Lectures · study circles · seminars · gatherings</text>
+  <text x="84" y="292" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-weight="400">Kajian Islam</text>
+  <text x="84" y="386" fill="#F5F0E6" font-family="Georgia, 'Times New Roman', serif" font-size="86" font-style="italic">di Bandung.</text>
+  <text x="84" y="466" fill="#A9B8B0" font-family="Helvetica, Arial, sans-serif" font-size="24">Kajian rutin · halaqah · seminar · pertemuan</text>
   <line x1="84" y1="524" x2="428" y2="524" stroke="#C9A45C" stroke-width="1.4" opacity=".7"/>
-  <text x="84" y="566" fill="#C9A45C" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3">MAJLIS.EXAMPLE.ORG</text>
+  <text x="84" y="566" fill="#C9A45C" font-family="Helvetica, Arial, sans-serif" font-size="16" letter-spacing="3">KIAS-BANDUNG.ID</text>
   <g transform="translate(930 315)" opacity=".9">
     <circle cx="0" cy="0" r="160" fill="none" stroke="#C9A45C" stroke-width="1" opacity=".35"/>
     <circle cx="0" cy="0" r="118" fill="none" stroke="#C9A45C" stroke-width="1" opacity=".45"/>

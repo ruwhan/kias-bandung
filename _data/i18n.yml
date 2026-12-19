@@ -29,6 +29,7 @@ id:
     online: Online
     teacher: Pengajar
     portrait_of: Potret
+    home: Beranda
   status:
     upcoming: Akan datang
     ongoing: Sedang berlangsung
@@ -276,6 +277,7 @@ en:
     online: Online
     teacher: Teacher
     portrait_of: Portrait of
+    home: Home
   status:
     upcoming: Upcoming
     ongoing: Ongoing

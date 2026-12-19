@@ -4,6 +4,32 @@
 <meta name="color-scheme" content="dark">
 <script>document.documentElement.classList.replace("no-js", "js");</script>
 {% seo %}
+{% assign org = site.data.organization %}
+{% assign org_id = '/' | absolute_url | append: '#organization' %}
+{% assign social_links = "" | split: "" %}
+{% if org.social.instagram %}{% assign social_links = social_links | push: org.social.instagram %}{% endif %}
+{% if org.social.youtube %}{% assign social_links = social_links | push: org.social.youtube %}{% endif %}
+{% if org.social.telegram %}{% assign social_links = social_links | push: org.social.telegram %}{% endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": {{ org_id | jsonify }},
+  "name": {{ org.name | jsonify }},
+  "alternateName": {{ org.short_name | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "logo": {
+    "@type": "ImageObject",
+    "url": {{ site.logo | absolute_url | jsonify }},
+    "width": 512,
+    "height": 512
+  },
+  "description": {{ org.description | strip_newlines | normalize_whitespace | jsonify }},
+  "slogan": {{ org.tagline | jsonify }},
+  "areaServed": "Bandung, Jawa Barat, Indonesia"{% if social_links.size > 0 %},
+  "sameAs": {{ social_links | jsonify }}{% endif %}
+}
+</script>
 {% if page.collection == "events" %}
   {% for tag in page.tags %}<meta property="article:tag" content="{{ tag | escape }}">
   {% endfor %}

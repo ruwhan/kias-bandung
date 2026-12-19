@@ -6,10 +6,12 @@
 title: "KIAS Bandung"
 tagline: "Kajian Islam/Ahlus-Sunnah Bandung"
 description: >-
-  Program komunitas independen untuk kajian, halaqah, seminar, dan pertemuan.
-  Lihat acara yang akan datang dan temukan tempat Anda di antara kami.
+  KIAS Bandung adalah wadah belajar dan bersilaturahmi bagi Ahlus-Sunnah di
+  Bandung melalui kajian Islam ilmiah, kajian rutin, halaqah, dan pertemuan
+  komunitas.
 author: "KIAS Bandung"
 lang: id
+locale: id_ID
 default_lang: id
 languages:
   - id
@@ -54,7 +56,11 @@ defaults:
   - scope:
       path: ""
     values:
-      image: /assets/images/og-default.png
+      image:
+        path: /assets/images/og-default.png
+        width: 1200
+        height: 630
+        alt: "KIAS Bandung — Kajian Islam/Ahlus-Sunnah Bandung"
   - scope:
       path: ""
       type: events
