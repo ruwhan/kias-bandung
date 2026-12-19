@@ -24,6 +24,7 @@ Tidak ada formulir kontak di sini. Orang sungguhan membaca kotak masuk, dan emai
 {{ venue.address }}
 
 {% if venue.maps_url %}[Dapatkan petunjuk arah]({{ venue.maps_url }}){% endif %}
+{% if site.data.organization.website %}[{{ site.data.organization.website | remove: 'https://' | remove: 'http://' }}]({{ site.data.organization.website }}){% endif %}
 
 Pintu biasanya dibuka 30 menit sebelum sesi. Jika Anda datang pertama kali, tiba sedikit lebih awal dan seseorang akan membantu Anda menemukan tempat duduk. Ruang salat dan akses tanpa tangga tersedia.
 

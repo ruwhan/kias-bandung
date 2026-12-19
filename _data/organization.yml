@@ -5,11 +5,12 @@ description: >-
   Program komunitas lokal yang independen untuk kajian, halaqah, seminar, dan
   pertemuan. Semua orang dipersilakan.
 email: salam@example.org
-location: Jakarta, Indonesia
+website: https://www.alhijrahbandung.com
+location: Cileunyi, Kab. Bandung, Jawa Barat
 venue:
-  name: Al-Amanah Hall
-  address: 12 Garden Walk, Jakarta
-  maps_url:
+  name: Ma'had Al-Hijrah Bandung
+  address: Jalan Desa Cimekar, Kp. Sukamaju, RT.02/RW.10, Desa Cimekar, Cileunyi, Kab. Bandung, Jawa Barat 40623
+  maps_url: https://maps.app.goo.gl/Zi6DAatHeTjcKaJcA
 social:
   instagram:
   youtube:

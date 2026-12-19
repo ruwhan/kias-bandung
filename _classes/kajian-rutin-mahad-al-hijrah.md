@@ -13,6 +13,7 @@ timezone: "Asia/Jakarta"
 format: in_person
 venue:
   name: Masjid Ma'had Al-Hijrah
+  address: Jalan Desa Cimekar, Kp. Sukamaju, RT.02/RW.10, Desa Cimekar, Cileunyi, Kab. Bandung, Jawa Barat 40623
 recurrence: Setiap Kamis
 start_date:
 end_date:

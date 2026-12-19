@@ -228,6 +228,7 @@ layout: default
         <h3>{{ 'home.where' | t }}</h3>
         <p>{{ org.venue.name }}<br>{{ org.venue.address }}</p>
         {% if org.venue.maps_url %}<a class="text-link" href="{{ org.venue.maps_url }}" rel="noopener">{{ 'home.directions' | t }} {% include icon.html name="external" %}</a>{% endif %}
+        {% if org.website %}<br><a class="text-link" href="{{ org.website }}" rel="noopener">{{ org.website | remove: 'https://' | remove: 'http://' }} {% include icon.html name="external" %}</a>{% endif %}
       </div>
       <div>
         <h3>{{ 'home.questions' | t }}</h3>
