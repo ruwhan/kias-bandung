@@ -19,7 +19,7 @@ timezone: Asia/Jakarta
 # Deployment target. For a GitHub Pages project site use:
 #   url: "https://USERNAME.github.io"
 #   baseurl: "/REPOSITORY"
-url: "https://ruwhan.github.io"
+url: "https://kias-bandung.id"
 baseurl: ""
 
 logo: /assets/images/logo-512.png
@@ -27,7 +27,7 @@ default_og_image: /assets/images/og-default.png
 title_separator: "—"
 
 # Show the sample-content notice. Set to false once real content is published.
-demo_mode: true
+demo_mode: false
 
 # Series pages and links are available in development, and hidden from
 # production builds by default. Source content stays in place.
