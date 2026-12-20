@@ -1,0 +1,8 @@
+{
+  "name": "kias-bandung",
+  "private": true,
+  "description": "KIAS Bandung static site",
+  "devDependencies": {
+    "lucide-static": "^1.94.0"
+  }
+}

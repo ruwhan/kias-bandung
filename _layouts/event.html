@@ -52,7 +52,7 @@ layout: default
               <a class="btn btn--ghost" href="{{ event.livestream_url }}" rel="noopener">{{ 'event_page.join_livestream' | t }} {% include icon.html name="external" %}</a>
             {% endif %}
             {% if event.venue.maps_url %}
-              <a class="btn btn--ghost" href="{{ event.venue.maps_url }}" rel="noopener">{{ 'event_page.directions' | t }} {% include icon.html name="external" %}</a>
+              <a class="btn btn--ghost" href="{{ event.venue.maps_url }}" rel="noopener">{% include icon.html name="directions" %} {{ 'event_page.directions' | t }}</a>
             {% endif %}
           </div>
         </div>
@@ -155,7 +155,7 @@ layout: default
           <dd>
             {{ event.venue.name }}<br>
             <span class="muted">{{ event.venue.address }}</span>
-            {% if event.venue.maps_url %}<br><a href="{{ event.venue.maps_url }}" rel="noopener">{{ 'event_page.directions' | t }} {% include icon.html name="external" %}</a>{% endif %}
+            {% if event.venue.maps_url %}<br><a href="{{ event.venue.maps_url }}" rel="noopener">{% include icon.html name="directions" %} {{ 'event_page.directions' | t }}</a>{% endif %}
           </dd>
         </div>
         {% endif %}

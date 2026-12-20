@@ -29,7 +29,7 @@ Datang ke kajian yang menarik bagi Anda, duduk di tempat yang nyaman, dan pulang
 
 Kajian rutin kami diadakan di **{{ site.data.organization.venue.name }}**, {{ site.data.organization.venue.address }}. Lihat [jadwal]({{ '/schedule/' | relative_url }}) untuk jadwal rutin, atau kunjungi [{{ site.data.organization.website | remove: 'https://' }}]({{ site.data.organization.website }}) untuk informasi kegiatan lainnya.
 
-{% if site.data.organization.venue.maps_url %}→ [Petunjuk arah]({{ site.data.organization.venue.maps_url }}){% endif %}
+{% if site.data.organization.venue.maps_url %}<p><a href="{{ site.data.organization.venue.maps_url }}"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-directions"></use></svg> Petunjuk arah</a></p>{% endif %}
 
 <div id="demo" class="callout" markdown="1">
 

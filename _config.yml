@@ -100,3 +100,4 @@ exclude:
   - scripts
   - vendor
   - .github
+  - node_modules
