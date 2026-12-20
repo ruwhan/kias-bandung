@@ -10,6 +10,17 @@ category: seminar
 format: in_person
 poster: /assets/posters/ya-robb-satukan-hati-kami.webp
 poster_2x: /assets/posters/ya-robb-satukan-hati-kami-2048.webp
+poster_variants:
+  - path: /assets/posters/ya-robb-satukan-hati-kami-480.webp
+    width: 480
+  - path: /assets/posters/ya-robb-satukan-hati-kami-640.webp
+    width: 640
+  - path: /assets/posters/ya-robb-satukan-hati-kami-768.webp
+    width: 768
+  - path: /assets/posters/ya-robb-satukan-hati-kami.webp
+    width: 1024
+  - path: /assets/posters/ya-robb-satukan-hati-kami-2048.webp
+    width: 2048
 poster_alt: "Poster dengan pemandangan masjid saat matahari terbenam di dalam lengkung emas berhias, mengiklankan Kajian Islam Ilmiah Priangan dan susunan acara empat sesi."
 venue:
   name: Masjid Agung Cimahi (MAC)

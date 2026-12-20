@@ -3,8 +3,12 @@
 
   const header = document.querySelector("[data-header]");
   if (header) {
+    let isScrolled = null;
     const updateHeader = () => {
-      header.classList.toggle("is-scrolled", window.scrollY > 8);
+      const next = window.scrollY > 8;
+      if (next === isScrolled) return;
+      isScrolled = next;
+      header.classList.toggle("is-scrolled", next);
     };
     updateHeader();
     window.addEventListener("scroll", updateHeader, { passive: true });
@@ -43,26 +47,49 @@
   const parallaxLayers = Array.from(document.querySelectorAll("[data-parallax-layer]"));
   if (parallaxLayers.length) {
     const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-    let motionEnabled = !motionQuery.matches;
+    const compactQuery = window.matchMedia("(max-width: 760px)");
+    let motionEnabled = !motionQuery.matches && !compactQuery.matches;
     let frame = null;
+    let hosts = [];
+
+    const collectHosts = () => {
+      const map = new Map();
+      parallaxLayers.forEach((layer) => {
+        const host = layer.closest("[data-parallax]");
+        if (!host) return;
+        if (!map.has(host)) map.set(host, []);
+        map.get(host).push(layer);
+      });
+      hosts = Array.from(map, ([host, layers]) => ({ host, layers }));
+    };
+
+    const clearParallax = () => {
+      parallaxLayers.forEach((layer) => {
+        layer.style.transform = "";
+      });
+    };
 
     const updateParallax = () => {
       frame = null;
       if (!motionEnabled) return;
 
       const viewport = window.innerHeight;
-      parallaxLayers.forEach((layer) => {
-        const host = layer.closest("[data-parallax]");
-        if (!host) return;
-
+      const writes = [];
+      hosts.forEach(({ host, layers }) => {
         const rect = host.getBoundingClientRect();
         if (rect.bottom < -200 || rect.top > viewport + 200) return;
 
         const progress = (rect.top + rect.height / 2 - viewport / 2) / viewport;
-        const depth = parseFloat(layer.dataset.parallaxDepth || "0.08");
-        const max = parseFloat(layer.dataset.parallaxMax || "20");
-        const shift = Math.max(-max, Math.min(max, progress * depth * 200));
-        layer.style.transform = `translate3d(0, ${shift.toFixed(2)}px, 0)`;
+        layers.forEach((layer) => {
+          const depth = parseFloat(layer.dataset.parallaxDepth || "0.08");
+          const max = parseFloat(layer.dataset.parallaxMax || "20");
+          const shift = Math.max(-max, Math.min(max, progress * depth * 200));
+          writes.push([layer, `translate3d(0, ${shift.toFixed(2)}px, 0)`]);
+        });
+      });
+
+      writes.forEach(([layer, transform]) => {
+        layer.style.transform = transform;
       });
     };
 
@@ -70,20 +97,26 @@
       if (frame === null) frame = window.requestAnimationFrame(updateParallax);
     };
 
-    const handleMotionChange = (event) => {
-      motionEnabled = !event.matches;
+    const handleMotionChange = () => {
+      const nextEnabled = !motionQuery.matches && !compactQuery.matches;
+      if (nextEnabled === motionEnabled) return;
+      motionEnabled = nextEnabled;
       if (!motionEnabled) {
-        parallaxLayers.forEach((layer) => {
-          layer.style.transform = "";
-        });
+        clearParallax();
       } else {
+        collectHosts();
         queueParallax();
       }
     };
 
+    collectHosts();
     window.addEventListener("scroll", queueParallax, { passive: true });
-    window.addEventListener("resize", queueParallax);
+    window.addEventListener("resize", () => {
+      collectHosts();
+      queueParallax();
+    });
     motionQuery.addEventListener?.("change", handleMotionChange);
+    compactQuery.addEventListener?.("change", handleMotionChange);
     queueParallax();
   }
 
